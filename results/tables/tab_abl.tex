@@ -1,0 +1,27 @@
+\begin{table}[t]
+\centering\footnotesize
+\caption{Ablation (error \%, mean of seeds 0, 1, 2). One component is removed from the final model; all other settings unchanged.}
+\label{tab:abl}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lcccc}
+\toprule
+ & \method{} & -- prior & -- output code & uniform\\
+Stream & (final) & correction & from EM & $p$\\
+\midrule
+S-iid & 31.1 & 29.6 & 33.1 & 32.0\\
+S-sort64 & 24.0 & 26.1 & 29.9 & 34.5\\
+S-sort16 & 17.8 & 22.5 & 27.9 & 50.3\\
+Fix-iid & 7.6 & 7.6 & 7.8 & 7.8\\
+Fix-sort64 & 4.2 & 7.8 & 5.4 & 8.5\\
+Few-iid & 53.5 & 53.3 & 62.2 & 70.4\\
+Swap-iid & 31.1 & 29.9 & 34.0 & 34.1\\
+Swap-sort64 & 22.2 & 25.5 & 30.3 & 42.2\\
+Swap-sort16 & 23.9 & 29.0 & 37.0 & 66.2\\
+X-iid & 21.0 & 20.9 & 28.9 & 33.0\\
+X-sort64 & 19.5 & 22.9 & 26.2 & 36.1\\
+X-sort16 & 20.4 & 25.0 & 29.4 & 58.8\\
+\midrule
+Mean & 23.0 & 25.0 & 29.3 & 39.5\\
+\bottomrule
+\end{tabular}
+\end{table}

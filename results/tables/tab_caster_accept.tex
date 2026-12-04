@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering\footnotesize
+\caption{CASTER (CASTER, configuration of the tables): share of batches whose certificate accepts the transported prediction (\%), and the error (\%) on the accepted and on the rejected batches (the frozen head predicts there), mean of seeds 0, 1, 2; last column: error on the whole stream. --: no batch in this group.}
+\label{tab:caster_accept}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lcccc}
+\toprule
+Stream & Accepted (\%) & Error, accepted & Error, rejected & Error, all\\
+\midrule
+S-iid & 0.0 & -- & 56.8 & 56.8\\
+S-sort64 & 0.0 & -- & 56.7 & 56.7\\
+S-sort16 & 0.0 & -- & 56.8 & 56.8\\
+Fix-iid & 0.0 & -- & 41.3 & 41.3\\
+Fix-sort64 & 0.0 & -- & 41.3 & 41.3\\
+Few-iid & 0.0 & -- & 57.7 & 57.7\\
+Swap-iid & 0.0 & -- & 57.0 & 57.0\\
+Swap-sort64 & 0.0 & -- & 56.9 & 56.9\\
+Swap-sort16 & 0.0 & -- & 56.9 & 56.9\\
+X-iid & 0.0 & -- & 34.2 & 34.2\\
+X-sort64 & 0.0 & -- & 34.1 & 34.1\\
+X-sort16 & 0.0 & -- & 34.2 & 34.2\\
+\bottomrule
+\end{tabular}
+\end{table}

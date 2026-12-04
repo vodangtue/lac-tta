@@ -1,0 +1,24 @@
+A0 configuration: ROID / ReservoirTTA SGD Nesterov; ReservoirTTA base ROID without consistency / prior correction, no 1e-12, skip rule; 64 features per cluster; 2000 source samples; log var without eps (research=True: as before): ok
+A1 MIUniform keeps 64 reservoir features per cluster (SIZE_OF_BUFFER 1024 / MAX_NUM_MODELS 16): ok
+A2 initialization: 1000 features from a fixed random.sample subset of 2000 of 2500 images, one shuffled loader (= vendored official initialize: init_style equal, threshold 0.30409); research rule uses all: ok
+A3 ReservoirTTA vs vendored official ROID_ReservoirTTA (16 batches, sizes [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 1, 8, 8, 8, 5]): max |diff| = 0.00e+00 (logits up to 1.30); clusters 3 vs 3; new-cluster flags [False, False, True, False, False, False, False, False, True, False, False, False, False, False, False, False] ; official perform_update [True, True, True, True, True, True, True, True, True, True, True, False, True, True, True, True]
+   outputs, cluster parameters, class probabilities, optimizer states and reservoir buffer agree: ok
+A4 a new cluster starts from uniform class probabilities (2 new clusters selected at creation); research=True copies the parent's (2 non-uniform starts): ok
+A5 official base learner: 0 strong augmentations and 0 prior corrections over the stream (research=True: 16 / 32): ok
+A6 zero-weight skip: a batch of one (NaN weights) leaves the cluster's parameters unchanged, updates its class probabilities (= official perform_update False); the standalone ROID still steps: ok
+B1 SAR adapts 30 BN tensors (stem + layer1-3, = official collect_params); layer4 BN unchanged: ok
+B2 SAR vs vendored official (ordinary): max |diff| = 0.00e+00, params 0.00e+00, resets 0 vs 0, EMA [0.329, 0.329, 0.329, 0.3347, 0.3347, 0.3347, 0.3494, 0.3274, 0.3303, 0.3391]
+B2 SAR vs vendored official (fc x7.75, resets): max |diff| = 0.00e+00, params 0.00e+00, resets 7 vs 7, EMA [0.2031, 0.2045, 0.1977, 0.1977, 0.197, 0.1951, 0.1951, 0.1977, 0.2048, 0.1946]
+   earlier behaviour (research=True) on the same stream: max |diff| to official = 1.12e-01 (> 0)
+   momentum cleared at a reset (everything else official): max |diff| to official = 3.73e-02 (> 0)
+   official reset restores the model and keeps the SGD momentum buffers (port: same): ok
+B3 SAR with an empty filter: parameters move by the SGD momentum (p - lr * 0.9 * buf), EMA unchanged; research=True: no step: ok
+B4 SAR: after a reset the (low) loss EMA is kept, as SAR.forward (self.ema = ema after reset()); research=True: None: ok
+C1 EATA vs vendored official forward_and_adapt_eata: max |diff| = 1.86e-05; reliable [7, 7, 5, 8, 5, 7, 7, 6, 5, 3], reliable and non-redundant [7, 0, 5, 0, 5, 0, 0, 6, 0, 3]; official steps [True, False, True, False, True, False, False, True, False, True]
+   EATA d_margin default 0.05; a step iff a sample passes both filters (no Fisher-only step): ok
+C2 EATA Fisher on exactly 2000 images (31 x 64 + 16) = official main.py loop (max rel. diff 0.00e+00): ok
+test_r3_baselines_official: all ok
+
+real	1m5.750s
+user	0m0.016s
+sys	0m0.031s

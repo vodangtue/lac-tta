@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering\footnotesize
+\caption{Clean RESISC45 test accuracy (\%, all 6,300 test images) of every source checkpoint with its BN running statistics (Source) and with the balanced class moments that \method{} uses as reference statistics (reference statistics), and the agreement of the two: $r$ = running variance / reference variance per channel; median over all BN channels of $\max(r, 1/r)$ and of $r$.}
+\label{tab:refcheck}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lcccc}
+\toprule
+ & \multicolumn{2}{c}{Clean accuracy (\%)} & \multicolumn{2}{c}{Variance ratio}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Checkpoint & Source & reference stat. & median $\max(r,1/r)$ & median $r$\\
+\midrule
+ResNet-50 (paper checkpoint) & 94.1 & 13.8 & 1.27 & 0.79\\
+ResNet-18 & 93.3 & 89.3 & 1.03 & 0.98\\
+ResNet-50 with IABN (NOTE) & 91.3 & 88.9 & 1.02 & 0.99\\
+ResNet-50, BN recalibrated & 94.0 & 91.4 & 1.05 & 0.96\\
+\bottomrule
+\end{tabular}
+\end{table}

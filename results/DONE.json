@@ -1,0 +1,22 @@
+{
+ "machine": "4090",
+ "run_id": "20261203T111807-74949",
+ "finished": "2026-12-04 08:08:44",
+ "finished_epoch": 1796371724.5491378,
+ "exit_code": 0,
+ "zip": "/root/results/results_4090.zip",
+ "zip_sha1": "56561cfb015d029e74e96b6b6745e255329d77da",
+ "ckpt_zip": "/root/results/ckpts_4090.zip",
+ "ckpt_zip_sha1": "4f445e686b248af0099338d92221679eb1f5f092",
+ "pending_jobs": 0,
+ "phases_not_done": [],
+ "notes": [
+  "2026-12-04 02:48:51 final-selected: watchdog killed worker pid 123155 running ('R50', 'S4', 'reservoirtta:lr=0.001,opt=adam', 0) since 2026-12-04 00:43:50 (0 min over its limit)"
+ ],
+ "shard": "1/1",
+ "shard_weights": [
+  1.0
+ ],
+ "selection_file": "selection.json",
+ "selection_digest": "41a3105a352e12983c3a96ab380c336f954a52a3"
+}

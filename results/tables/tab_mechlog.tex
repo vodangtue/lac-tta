@@ -1,0 +1,19 @@
+\begin{sidewaystable}
+\centering\small
+\caption{Mechanism statistics of \method{} (labels used for diagnosis only), averaged over batches, BN layers and channels, then over seeds 0, 1, 2: total-variation error of the class proportions used for the running code ($\bar p$) and for the output code ($p_{\text{EM}}$); drift (change from the previous batch of the same visit) and dispersion (distance from the mean of the visit) of the code of a single batch with estimated or true proportions and of the running code, in $|\log a|$ and $|b|/\sigma_s$.}
+\label{tab:mechlog}
+\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\textheight}
+\begin{tabular}{lcccccccc}
+\toprule
+ & \multicolumn{2}{c}{Proportion TV} & \multicolumn{2}{c}{Drift, $\log a$} & \multicolumn{2}{c}{Dispersion, $\log a$} & \multicolumn{2}{c}{Dispersion, $b/\sigma$}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+Stream & running ($\bar p$) & output ($p_{\text{EM}}$) & single batch & running code & single batch (est.\ $p$) & single batch (true $p$) & single batch (est.\ $p$) & running code\\
+\midrule
+Fix-sort64 & 0.229 & 0.072 & 0.114 & 0.008 & 0.090 & 0.123 & 0.060 & 0.011\\
+S-sort16 & 0.552 & 0.357 & 0.098 & 0.010 & 0.098 & 0.144 & 0.134 & 0.045\\
+X-sort64 & 0.480 & 0.267 & 0.138 & 0.014 & 0.143 & 0.175 & 0.185 & 0.048\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{sidewaystable}

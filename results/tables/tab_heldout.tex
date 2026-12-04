@@ -1,0 +1,29 @@
+\begin{table*}[t]
+\centering\footnotesize
+\caption{Held-out evaluation with the frozen method (error \%, mean $\pm$ sd over seeds 0, 1, 2). RESISC45 source; targets CLRS, RSD46-WHU and RSI-CB256, no added corruption; H-iid: i.i.d., batch size 64; H-sort64/H-sort16: class-sorted, batch size 64/16. None of these datasets was used during development. Every configuration was selected with ResNet-50 on validation and is used unchanged with ResNet-18. Configurations selected on validation (Table~\ref{tab:selection}): TRIBE: lr 0.0005; UniTTA (BDN + COFA): $\gamma$ 0; LAME: $k$-NN, $k=3$; EATA: Adam, lr 0.001; ROID: Adam, lr 0.001; ReservoirTTA: Adam, lr 0.001.}
+\label{tab:heldout}
+\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{3}{c}{ResNet-50} & \multicolumn{3}{c}{ResNet-18}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Method & H-iid & H-sort64 & H-sort16 & H-iid & H-sort64 & H-sort16\\
+\midrule
+Source & 36.5{\scriptsize$\pm$0.2} & 36.5{\scriptsize$\pm$0.2} & 36.5{\scriptsize$\pm$0.2} & 37.4{\scriptsize$\pm$0.4} & 37.4{\scriptsize$\pm$0.4} & 37.4{\scriptsize$\pm$0.4}\\
+Source, reference statistics$^{\mathrm{a}}$ & 90.6{\scriptsize$\pm$0.1} & 90.5{\scriptsize$\pm$0.1} & 90.6{\scriptsize$\pm$0.1} & 45.7{\scriptsize$\pm$0.1} & 45.7{\scriptsize$\pm$0.1} & 45.7{\scriptsize$\pm$0.1}\\
+BN-Adapt & 43.4{\scriptsize$\pm$0.2} & 79.7{\scriptsize$\pm$0.4} & 89.0{\scriptsize$\pm$0.2} & 43.1{\scriptsize$\pm$0.5} & 81.4{\scriptsize$\pm$0.8} & 90.8{\scriptsize$\pm$0.4}\\
+UniTTA-BDN & 35.4{\scriptsize$\pm$0.3} & 35.9{\scriptsize$\pm$0.2} & 35.7{\scriptsize$\pm$0.2} & 37.9{\scriptsize$\pm$0.3} & 38.1{\scriptsize$\pm$0.2} & 38.0{\scriptsize$\pm$0.2}\\
+UniTTA (BDN + COFA) & 41.1{\scriptsize$\pm$0.5} & 32.5{\scriptsize$\pm$0.3} & 31.1{\scriptsize$\pm$0.6} & 44.1{\scriptsize$\pm$0.1} & 35.3{\scriptsize$\pm$0.5} & 36.0{\scriptsize$\pm$0.1}\\
+\uni{} & 40.5{\scriptsize$\pm$0.4} & 32.6{\scriptsize$\pm$0.3} & 32.5{\scriptsize$\pm$0.2} & 44.1{\scriptsize$\pm$0.3} & 34.5{\scriptsize$\pm$0.4} & 34.8{\scriptsize$\pm$0.6}\\
+TRIBE$^\dagger$ & 33.6{\scriptsize$\pm$0.1} & 34.6{\scriptsize$\pm$0.3} & 34.7{\scriptsize$\pm$0.5} & 36.2{\scriptsize$\pm$0.6} & 36.8{\scriptsize$\pm$0.4} & 37.8{\scriptsize$\pm$0.7}\\
+CASTER & 36.5{\scriptsize$\pm$0.3} & 36.5{\scriptsize$\pm$0.3} & 36.5{\scriptsize$\pm$0.3} & 37.4{\scriptsize$\pm$0.4} & 37.4{\scriptsize$\pm$0.4} & 37.4{\scriptsize$\pm$0.4}\\
+LAME$^\dagger$ & 33.8{\scriptsize$\pm$0.2} & 29.2{\scriptsize$\pm$0.3} & \textbf{28.1}{\scriptsize$\pm$0.3} & \textbf{35.0}{\scriptsize$\pm$0.2} & 29.9{\scriptsize$\pm$0.4} & \textbf{28.6}{\scriptsize$\pm$0.3}\\
+CASTER, no gate & 45.8{\scriptsize$\pm$0.1} & 72.3{\scriptsize$\pm$0.5} & 91.2{\scriptsize$\pm$0.2} & 45.4{\scriptsize$\pm$0.3} & 71.1{\scriptsize$\pm$0.1} & 90.8{\scriptsize$\pm$0.0}\\
+\midrule
+\textbf{\method{}} & \textbf{32.8}{\scriptsize$\pm$0.2} & \textbf{24.2}{\scriptsize$\pm$0.3} & 33.4{\scriptsize$\pm$0.5} & 35.1{\scriptsize$\pm$0.4} & \textbf{23.8}{\scriptsize$\pm$0.2} & 32.1{\scriptsize$\pm$0.3}\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\\[2pt]\parbox{\linewidth}{\scriptsize $^{\mathrm{a}}$Source with the balanced class moments of \method{} in place of the BN running statistics (no adaptation); see \ref{app:recal}.}
+\end{table*}

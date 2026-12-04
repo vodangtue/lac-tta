@@ -1,0 +1,15 @@
+\begin{table}[t]
+\centering\footnotesize
+\caption{Validation error (\%) of the running code for three values of $w$ (rows of Table~\ref{tab:selection}). V-real: mean of seeds 0--2; other streams: seed 0 (the selection protocol).}
+\label{tab:val}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lcccccc}
+\toprule
+ & V-iid & V-sort64 & V-sort16 & V-fix & V-real & Mean\\
+\midrule
+$w = 1$ (final) & 28.0 & 20.5 & 18.0 & 28.1 & 15.8 & 22.08\\
+$w = 0.75$ & 27.5 & 20.3 & 18.7 & 28.1 & 17.2 & 22.36\\
+$w = 0.5$ & 27.1 & 20.3 & 20.0 & 27.9 & 20.3 & 23.13\\
+\bottomrule
+\end{tabular}
+\end{table}

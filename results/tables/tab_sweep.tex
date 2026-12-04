@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering\footnotesize
+\caption{Label-correlation sweep on the real-image streams (X protocol, batch 64): the same visits and the same per-image haze in every ordering; only the order changes. Error (\%), mean$\pm$sd over seeds 0, 1, 2. Measured label statistics in Table~\ref{tab:sweepstats}.}
+\label{tab:sweep}
+\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{lccccc}
+\toprule
+Method & i.i.d. & Dir 0.3 & Dir 0.1 & Dir 0.01 & sorted\\
+\midrule
+\textbf{\method{}} & 21.2$\pm$0.6 & 21.1$\pm$0.7 & \textbf{20.8}$\pm$0.6 & \textbf{20.8}$\pm$0.7 & \textbf{19.5}$\pm$0.4\\
+BN-Adapt & 23.8$\pm$0.0 & 33.8$\pm$0.4 & 43.6$\pm$0.6 & 55.7$\pm$0.6 & 73.0$\pm$0.6\\
+\uni{} & 27.4$\pm$1.0 & 25.6$\pm$0.3 & 26.1$\pm$0.7 & 25.1$\pm$0.9 & 19.8$\pm$0.1\\
+LAME$^\dagger$ & 33.7$\pm$0.5 & 32.2$\pm$0.2 & 31.1$\pm$0.3 & 30.0$\pm$0.3 & 29.8$\pm$0.5\\
+TRIBE$^\dagger$ & \textbf{19.7}$\pm$0.3 & \textbf{20.1}$\pm$0.2 & 20.9$\pm$0.6 & 22.1$\pm$0.4 & 23.8$\pm$0.1\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

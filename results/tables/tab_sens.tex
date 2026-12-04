@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering\footnotesize
+\caption{Sensitivity of the running proportions (error \%, mean of seeds 0, 1, 2). $w$: weight of the mean prediction in $\bar p$; $a_{\max}$: clip of the running scale $a$. One setting is changed at a time from the final configuration. $^{\mathrm{f}}$: at least one seed produced non-finite outputs under mixed precision and was rerun entirely in float32.}
+\label{tab:sens}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lccccccc}
+\toprule
+ & S-sort64 & S-sort16 & Swap-sort64 & X-iid & X-sort64 & X-sort16 & Mean\\
+\midrule
+$w = 1$, $a_{\max} = 2$ (final) & 24.0 & 17.8 & 22.2 & 21.0 & 19.5 & 20.4 & 20.8\\
+\midrule
+$w$ 0.75 & 23.1 & 18.5 & 21.5 & 21.1 & 20.3 & 23.2 & 21.3\\
+$w$ 0.5 & 22.7 & 19.7 & 21.6 & 21.3 & 21.3 & 26.9 & 22.3\\
+$a_{\max}$ 1.5 & 26.9 & 20.1 & 25.8 & 24.4 & 22.8 & 24.1 & 24.0\\
+$a_{\max}$ 3 & 23.3$^{\mathrm{f}}$ & 18.1$^{\mathrm{f}}$ & 21.6 & 19.8 & 19.8$^{\mathrm{f}}$ & 19.8$^{\mathrm{f}}$ & 20.4\\
+$a_{\max}$ 4 & 23.3$^{\mathrm{f}}$ & 18.3$^{\mathrm{f}}$ & 21.4 & 19.3 & 19.6$^{\mathrm{f}}$ & 19.0$^{\mathrm{f}}$ & 20.2\\
+\bottomrule
+\end{tabular}
+\end{table}

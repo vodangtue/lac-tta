@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering\footnotesize
+\caption{Measured label statistics of the sweep streams (within visits, batch 64, mean over seeds 0--2). Classes: classes present per batch; Eff.: effective classes per batch ($\exp$ of the label entropy); Max.: largest class share of a batch; Lag 1: probability that two consecutive images share their class; Overlap: histogram intersection of consecutive batches.}
+\label{tab:sweepstats}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lccccc}
+\toprule
+Order & Classes & Eff. & Max. & Lag 1 & Overlap\\
+\midrule
+i.i.d. & 18.7 & 16.6 & 0.11 & 0.05 & 0.68\\
+Dir 0.3 & 14.0 & 10.4 & 0.22 & 0.14 & 0.48\\
+Dir 0.1 & 9.9 & 7.0 & 0.30 & 0.24 & 0.39\\
+Dir 0.01 & 5.4 & 4.3 & 0.38 & 0.40 & 0.36\\
+sorted & 2.9 & 2.5 & 0.54 & 0.97 & 0.11\\
+\bottomrule
+\end{tabular}
+\end{table}

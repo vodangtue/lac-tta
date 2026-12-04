@@ -1,0 +1,28 @@
+\begin{table}[t]
+\centering\footnotesize
+\caption{Inference cost on one dedicated AMD Instinct MI300X VF GPU (ResNet-50), on X-sort64 (batch size 64) and X-sort16 (batch size 16). Time: model and adaptation time per image in ms, the median of 5 repeats; each repeat uses a freshly initialized method on the same first 30 batches, after 10 warm-up batches, and is divided by the number of images. Memory: the method's peak GPU memory in GB, above the preloaded inputs and the shared source model. Error: \% on the same streams, mean of seeds 0, 1, 2. Data preparation is excluded and takes 0.06 and 0.06 ms per image. All methods run with float16 mixed precision, except $^{\mathrm{p}}$NOTE, which runs in float32 by design (official implementation). $^{\mathrm{a}}$NOTE's error with its IABN-trained source (Table~\ref{tab:note}); the timing does not depend on the source weights. }
+\label{tab:cost}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lccccccc}
+\toprule
+ & & \multicolumn{2}{c}{ms / image} & \multicolumn{2}{c}{peak GB} & \multicolumn{2}{c}{Error (\%)}\\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}
+Method & Backprop. & X-sort64 & X-sort16 & X-sort64 & X-sort16 & X-sort64 & X-sort16\\
+\midrule
+Source & no & 0.14 & 0.31 & 0.58 & 0.19 & 34.1 & 34.2\\
+BN-Adapt & no & 0.15 & 0.32 & 0.58 & 0.19 & 73.0 & 87.7\\
+$\alpha$-BN & no & 0.23 & 0.61 & 0.58 & 0.21 & 34.4 & 43.4\\
+MemBN & no & 0.42 & 1.54 & 0.59 & 0.22 & 24.1 & 25.9\\
+CASTER & no & 0.20 & 0.44 & 0.58 & 0.18 & 34.1 & 34.2\\
+UniTTA-BDN & no & 1.89 & 5.70 & 1.22 & 0.43 & 22.2 & 22.3\\
+\uni{} & no & 1.93 & 5.75 & 1.22 & 0.42 & 20.2 & 19.6\\
+NOTE, IABN at test time only$^{\mathrm{p}}$ & yes & 1.87 & 6.09 & 10.39 & 10.35 & 24.2$^{\mathrm{a}}$ & 24.4$^{\mathrm{a}}$\\
+TRIBE$^\dagger$ & yes & 6.13 & 16.22 & 9.30 & 2.59 & 23.8 & 21.5\\
+LAME$^\dagger$ & no & 0.20 & 0.46 & 0.58 & 0.18 & 29.8 & 29.6\\
+ROID$^\dagger$ & yes & 1.20 & 2.39 & 4.40 & 1.34 & 69.9 & 87.9\\
+RoTTA & yes & 3.41 & 2.72 & 6.77 & 5.64 & 30.2 & 29.6\\
+ReservoirTTA$^\dagger$ & yes & 1.05 & 2.58 & 2.89 & 0.89 & 73.1 & 88.0\\
+\textbf{\method{}} & no & 0.86 & 3.27 & 0.59 & 0.25 & 19.5 & 20.4\\
+\bottomrule
+\end{tabular}
+\end{table}

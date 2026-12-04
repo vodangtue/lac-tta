@@ -1,0 +1,18 @@
+phase,task,gpu,est_a100_h,command
+prep,"host checks: free GPU memory (4090 >= 23 GB; A100 40 / 80 GB), RAM >= 48 GB, disk >= 150 GB",False,0.0,run_all.py
+prep,"unit, pipeline, data, runner tests",False,0.0,"tests/test_units.py, test_pipeline_*, test_data_*, test_runner_*, test_r2orch_*"
+prep,"equivalence tests (official code, research code) -> equivalence.json",False,0.0,"tests/equivalence_*.py, tests/test_baselines_aug.py"
+prep,pin checkpoints R50 / R18,False,0.0,run_all.py (sha1 prefixes 5cea7ab58893 / 8142a42d3495)
+prep,"pools, class statistics, CASTER statistics (R50, R18)",True,0.5,suite.py --prep ...
+prep,IABN source for NOTE,True,0.5,train_iabn.py --out <out>/ckpt/source_resnet50_iabn_224.pt
+prep,"BN-recalibrated checkpoint (built once, pinned)",True,0.05,scripts/build_recal.py --ckpt R50 --out <out>/ckpt
+prep,"reference checks R50, R18, IABN, RECAL (clean accuracy, BN agreement)",True,0.1,run.py --refcheck -> <out>/refcheck
+prep,"GPU smoke tests (all families, fp32 retry) + CIFAR smoke",True,0.2,smoke.py; cifar/run_cifar.py --check / --smoke
+selection,validation selection,False,0.0,suite.py --select
+cifar,"CIFAR-100-C, 6 methods x C1-C4 x 3 seeds (72 runs)",True,4.0,cifar/run_cifar.py
+analysis,analysis.py R50 + R18 x seeds 0-2 (6 runs),True,1.2,analysis.py --arch A --seed k
+cpu,sweep label statistics,False,0.0,scripts/sweep_label_stats.py
+cpu,fig_corruptions.png,False,0.0,scripts/render_corruptions.py
+audit,gradient / Balanced-BN / CASTER audits with the selected specs,True,0.1,audit/*.py --out <out>/audit --spec ...
+bench,cost benchmark (alone on the GPU),True,0.4,bench.py --runs <out>/runs
+finish,"summaries, STATUS, tables, zip, DONE",False,0.0,run_all.py --finish-only

@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering\footnotesize
+\caption{CIFAR-100-C in the official UniTTA benchmark code (ResNeXt-29 AugMix, batch size 64, 15 corruptions at severity 5, balanced): error (\%), mean$\pm$sd over seeds 0, 1, 2. Official settings (class correlation, domain correlation): C-iid = i1n1 (i.i.d., 0.85), C-corr-seq = n111 (0.95, 1.0: each domain once, in sequence), C-corr-mix = n1i1 (0.95, i.i.d.: domains mixed within batches), C-corr = n1n1 (0.95, 0.85). \method{} uses its frozen configuration (no re-tuning); the baselines, including LAME ($k$-NN affinity, $k=5$), use the official configurations of the benchmark.}
+\label{tab:cifar}
+\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{lcccc}
+\toprule
+Method & C-iid & C-corr-seq & C-corr-mix & C-corr\\
+\midrule
+\textbf{\method{}} & 45.9$\pm$0.2 & \textbf{14.4}$\pm$0.2 & \textbf{23.1}$\pm$0.1 & \textbf{24.3}$\pm$0.7\\
+BN-Adapt & \textbf{44.8}$\pm$0.1 & 76.5$\pm$0.2 & 79.4$\pm$0.3 & 79.2$\pm$0.6\\
+UniTTA & 47.7$\pm$0.2 & 25.0$\pm$0.1 & 27.1$\pm$0.1 & 29.7$\pm$0.9\\
+LAME & 47.7$\pm$0.1 & 33.5$\pm$0.3 & 32.4$\pm$0.4 & 33.0$\pm$0.9\\
+TRIBE & 46.0$\pm$0.3 & 34.3$\pm$0.1 & 48.0$\pm$0.7 & 47.5$\pm$0.9\\
+Source & 46.5$\pm$0.2 & 46.3$\pm$0.2 & 46.5$\pm$0.4 & 46.8$\pm$0.6\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

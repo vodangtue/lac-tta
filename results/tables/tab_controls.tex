@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering\footnotesize
+\caption{Controls (error \%, mean$\pm$sd over seeds 0, 1, 2): \method{} with the true class proportions of each batch in both passes (oracle, a diagnostic that uses labels), and EMA-BN, which moves the BN statistics towards each batch with \method{}'s step size (no class model), with and without the output prior correction.}
+\label{tab:controls}
+\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{lccc}
+\toprule
+Method & Fix-sort64 & S-sort16 & X-sort64\\
+\midrule
+\textbf{\method{}} & 4.2$\pm$0.1 & 17.8$\pm$0.4 & 19.5$\pm$0.4\\
+\method{}, true proportions (oracle) & \textbf{3.1}$\pm$0.1 & \textbf{2.2}$\pm$0.1 & \textbf{3.5}$\pm$0.2\\
+EMA-BN (control) & 13.7$\pm$0.2 & 54.7$\pm$0.2 & 39.4$\pm$0.3\\
+EMA-BN + prior correction & 8.4$\pm$0.1 & 50.3$\pm$0.3 & 33.5$\pm$0.5\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

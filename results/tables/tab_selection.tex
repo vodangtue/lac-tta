@@ -1,0 +1,79 @@
+\begin{table}[t]
+\centering\scriptsize
+\caption{Validation selection, one rule for every tuned method: score = mean error over V-iid, V-sort64, V-sort16, V-fix (seed 0) and V-real (mean of seeds 0--2); the default (first row of each method) is replaced only if another candidate is better by at least 0.3 points (ties by the order shown). Selected configurations in bold. The configuration of \method{} is fixed, not selected on validation: its first row is the final configuration; its other candidates (one change at a time) are reported for transparency only. Optimizer profiles of the gradient-based baselines: SGD with lr $10^{-4}$ (default), $2.5\cdot10^{-4}$, $10^{-3}$, and Adam with lr $10^{-4}$, $10^{-3}$ (SAR: SGD only). Candidates not run: lac: output-code mixing weight 0.3 vs 1 (research grid tr30/tr100) (the output pass uses eta = 1 (fixed in lac/method.py)); lac: separate kappa for the EM of the state pass (research grid 16, 64) (one alpha serves both passes in lac/method.py); lac\_mem: domain-memory variant (w = 0.75, w = 1) (variant dropped from the paper); rotta: optimizer profiles (Adam 1e-4, SGD 1e-4 / 2.5e-4 / 1e-3) (RoTTA is run in its official configuration). $^{\mathrm{f}}$: at least one seed produced non-finite outputs under mixed precision and was rerun entirely in float32.}
+\label{tab:selection}
+\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{llcccccc}
+\toprule
+Method & Candidate & V-iid & V-sort64 & V-sort16 & V-fix & V-real & Score\\
+\midrule
+\method{} & final configuration & 28.0 & 20.5 & 18.0 & 28.1 & 15.8 & \textbf{22.08}\\
+ & running proportions: running $p$ EM & 96.6 & 94.3 & 19.1 & 97.5 & 15.3 & 64.56\\
+ & running proportions: running $p$ uniform & 26.7 & 20.3 & 23.4 & 27.9 & 26.1 & 24.88\\
+ & running proportions: $a_{\max}$ 4, running $p$ EM & 96.0 & 93.4 & 19.4 & 88.3 & 15.4 & 62.50\\
+ & running clip $a_{\max}$: $a_{\max}$ 1.5 & 30.7 & 24.8 & 20.8 & 29.2 & 15.8 & 24.27\\
+ & running clip $a_{\max}$: $a_{\max}$ 3 & 27.9 & 20.8 & 17.5 & 27.9 & 16.2 & 22.06\\
+ & running clip $a_{\max}$: $a_{\max}$ 4 & 28.0 & 20.9$^{\mathrm{f}}$ & 17.6 & 27.9 & 16.1 & 22.09\\
+ & output code: output $p$ none (state pass) & 29.7 & 27.2 & 27.8 & 27.2 & 20.7 & 26.53\\
+ & output code: output $p$ mean & 19.5 & 26.4 & 30.9 & 26.0 & 21.0 & 24.77\\
+ & output code: output $p$ uniform & 19.0 & 57.7 & 82.9 & 26.3 & 84.7 & 54.12\\
+ & EM shrinkage $\kappa$: $\kappa$ 16 & 24.6 & 21.9 & 32.5 & 26.9 & 29.1 & 26.99\\
+ & output clip: $a_{\max}^{\mathrm{out}}$ 2 & 28.7 & 21.3 & 19.0 & 29.2 & 18.4 & 23.33\\
+ & weight $w$: $w$ 0.75 & 27.5 & 20.3 & 18.7 & 28.1 & 17.2 & 22.36\\
+ & weight $w$: $w$ 0.5 & 27.1 & 20.3 & 20.0 & 27.9 & 20.3 & 23.13\\
+ & prior correction: no prior correction & 26.8 & 23.2 & 22.5 & 27.8 & 19.8 & 24.02\\
+\midrule
+TRIBE & default & 36.5 & 34.6 & 35.2 & 29.0 & 9.8 & 29.03\\
+ & lr 0.0005 & 36.3 & 34.5 & 33.5 & 27.0 & 10.4 & \textbf{28.32}\\
+ & lr 0.0001 & 36.9 & 34.7 & 33.6 & 26.0 & 12.1 & 28.67\\
+\midrule
+CASTER & default & 40.2 & 40.0 & 40.2 & 76.1 & 12.6 & \textbf{41.81}\\
+ & $\tau$ 0.5 & 40.2 & 40.1 & 40.2 & 76.1 & 12.6 & 41.82\\
+ & $\tau$ 1.5 & 41.0 & 40.0 & 40.2 & 76.1 & 12.6 & 41.99\\
+\midrule
+UniTTA (BDN + COFA) & default & 36.2 & 30.3 & 32.7 & 31.5 & 8.8 & 27.91\\
+ & $\gamma$ 0.05 & 38.1 & 29.0 & 31.0 & 31.5 & 8.9 & 27.69\\
+ & $\gamma$ 0 & 35.7 & 29.2 & 28.9 & 31.3 & 8.3 & \textbf{26.68}\\
+\midrule
+LAME & default & 89.3 & 59.7 & 34.2 & 97.7 & 3.4 & 56.85\\
+ & RBF, $k=3$ & 84.3 & 55.6 & 33.4 & 97.7 & 3.4 & 54.89\\
+ & $k$-NN, $k=5$ & 47.9 & 34.3 & 32.2 & 87.4 & 3.8 & 41.10\\
+ & $k$-NN, $k=3$ & 43.1 & 35.3 & 34.3 & 80.4 & 6.3 & \textbf{39.89}\\
+ & $k$-NN, $k=1$ & 40.7 & 38.4 & 38.4 & 76.9 & 10.8 & 41.04\\
+\midrule
+TENT & default & 18.9 & 59.6 & 83.3 & 26.1 & 85.0 & \textbf{54.59}\\
+ & SGD, lr 0.00025 & 18.9 & 59.6 & 83.4 & 26.0 & 85.0 & 54.61\\
+ & SGD, lr 0.001 & 18.8 & 59.8 & 83.8 & 25.3 & 85.3 & 54.59\\
+ & Adam, lr 0.0001 & 18.4 & 60.1 & 84.4 & 24.3 & 85.7 & 54.59\\
+ & Adam, lr 0.001 & 18.2 & 65.8 & 93.0 & 21.3 & 92.1 & 58.09\\
+\midrule
+EATA & default & 18.9 & 59.6 & 83.2 & 26.2 & 85.0 & 54.57\\
+ & SGD, lr 0.00025 & 18.9 & 59.6 & 83.2 & 26.1 & 84.9 & 54.56\\
+ & SGD, lr 0.001 & 18.9 & 59.7 & 83.2 & 25.7 & 85.0 & 54.49\\
+ & Adam, lr 0.0001 & 18.9 & 59.6 & 83.2 & 26.1 & 85.0 & 54.56\\
+ & Adam, lr 0.001 & 18.9 & 60.3 & 83.3 & 23.7 & 84.9 & \textbf{54.23}\\
+ & $\epsilon_{\mathrm{red}}$ (redundancy margin) 0.4 & 19.0 & 59.6 & 83.2 & 26.2 & 84.9 & 54.57\\
+\midrule
+SAR & default & 18.9 & 59.6 & 83.2 & 26.2 & 85.0 & \textbf{54.57}\\
+ & lr 0.00025 & 18.9 & 59.5 & 83.2 & 26.0 & 85.0 & 54.53\\
+ & lr 0.001 & 18.8 & 59.6 & 83.2 & 25.3 & 85.0 & 54.38\\
+ & model-recovery threshold 0 & 18.9 & 59.6 & 83.2 & 26.2 & 84.9 & 54.56\\
+\midrule
+ROID & default & 18.8 & 55.0 & 82.7 & 25.8 & 84.5 & 53.33\\
+ & SGD, lr 0.00025 & 18.7 & 54.9 & 82.8 & 25.1 & 84.5 & 53.20\\
+ & SGD, lr 0.001 & 18.3 & 55.0 & 83.1 & 21.8 & 84.8 & 52.61\\
+ & Adam, lr 0.0001 & 18.7 & 54.8 & 82.7 & 25.5 & 84.5 & 53.25\\
+ & Adam, lr 0.001 & 17.9 & 54.9 & 83.5 & 20.8 & 84.8 & \textbf{52.40}\\
+\midrule
+ReservoirTTA & default & 18.9 & 59.6 & 83.2 & 26.0 & 85.0 & 54.53\\
+ & SGD, lr 0.00025 & 18.8 & 59.6 & 83.3 & 25.5 & 85.0 & 54.45\\
+ & SGD, lr 0.001 & 18.0 & 59.8 & 83.5 & 23.1 & 85.2 & 53.94\\
+ & Adam, lr 0.0001 & 18.8 & 59.6 & 83.3 & 25.7 & 85.0 & 54.47\\
+ & Adam, lr 0.001 & 17.3 & 60.3 & 83.9 & 21.5 & 85.3 & \textbf{53.65}\\
+\midrule
+RoTTA & default & 41.2 & 41.2 & 40.5 & 25.4 & 12.5 & \textbf{32.17}\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

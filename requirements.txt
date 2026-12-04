@@ -1,0 +1,17 @@
+# Pinned for the image pools and corruption streams (audit 2026-12-01). torch / torchvision: major.minor only (the GPU
+# machine installs a CUDA build of the same release, setup_rent.sh); datasets / pillow / numpy: exact, since decoding and
+# resizing the images (datasets, pillow) and the batch plans (numpy) determine the pool SHA-1s checked by
+# lac.data.check_pools. Install with the constraints file: pip install -r requirements.txt -c constraints.txt
+torch==2.8.*
+torchvision==0.23.*
+datasets==3.2.0
+numpy==2.2.6
+pillow==12.3.0
+huggingface_hub
+pyarrow
+fsspec
+dill
+multiprocess
+pandas
+tabulate
+scipy

@@ -1,0 +1,18 @@
+\begin{table*}[t]
+\centering\footnotesize
+\caption{Running proportions $\times$ clip of the running scale (error \%, mean$\pm$sd over seeds 0, 1, 2). Only the proportion estimate written into the running code and $a_{\max}$ change; output pass, momentum, prior correction, initialization, seeds and streams are identical. The final configuration is set in bold; it is not the best on every stream. $^{\mathrm{f}}$: at least one seed produced non-finite outputs under mixed precision and was rerun entirely in float32.}
+\label{tab:2x2}
+\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{llcccccccc}
+\toprule
+State $p$ & $a_{\max}$ & Fix-iid & V-fix & S-sort64 & S-sort16 & Swap-sort16 & X-iid & X-sort64 & X-sort16\\
+\midrule
+mean & 2 (final) & \textbf{7.6}{\scriptsize$\pm$0.1} & \textbf{28.2}{\scriptsize$\pm$0.2} & \textbf{24.0}{\scriptsize$\pm$0.1} & \textbf{17.8}{\scriptsize$\pm$0.4} & \textbf{23.9}{\scriptsize$\pm$0.2} & \textbf{21.0}{\scriptsize$\pm$0.5} & \textbf{19.5}{\scriptsize$\pm$0.4} & \textbf{20.4}{\scriptsize$\pm$0.2}\\
+EM & 2 & 96.1{\scriptsize$\pm$0.1} & 95.3{\scriptsize$\pm$3.6} & 92.2{\scriptsize$\pm$2.2} & 20.9{\scriptsize$\pm$0.6} & 27.5{\scriptsize$\pm$0.9} & 22.8{\scriptsize$\pm$0.9} & 20.6{\scriptsize$\pm$1.3} & 18.1{\scriptsize$\pm$0.4}\\
+mean & 4 & 7.7{\scriptsize$\pm$0.0} & 27.9{\scriptsize$\pm$0.3} & 23.3$^{\mathrm{f}}${\scriptsize$\pm$0.2} & 18.3$^{\mathrm{f}}${\scriptsize$\pm$0.3} & 24.1$^{\mathrm{f}}${\scriptsize$\pm$0.2} & 19.3{\scriptsize$\pm$0.4} & 19.6$^{\mathrm{f}}${\scriptsize$\pm$0.4} & 19.0$^{\mathrm{f}}${\scriptsize$\pm$0.3}\\
+EM & 4 & 96.1{\scriptsize$\pm$0.1} & 88.1{\scriptsize$\pm$0.7} & 95.0{\scriptsize$\pm$0.1} & 22.5$^{\mathrm{f}}${\scriptsize$\pm$0.4} & 28.5$^{\mathrm{f}}${\scriptsize$\pm$1.4} & 18.9{\scriptsize$\pm$0.3} & 20.9{\scriptsize$\pm$0.3} & 16.6$^{\mathrm{f}}${\scriptsize$\pm$0.4}\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}

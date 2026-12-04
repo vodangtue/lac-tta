@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering\footnotesize
+\caption{Matched seeds on the four main class-sorted streams: error (\%), mean$\pm$sd over seeds 0, 1, 2 on identical streams (baselines in their validation-selected configurations).}
+\label{tab:seeds}
+\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{lcccc}
+\toprule
+Method & S-sort64 & S-sort16 & Swap-sort64 & Swap-sort16\\
+\midrule
+\textbf{\method{}} & \textbf{24.0}$\pm$0.1 & \textbf{17.8}$\pm$0.4 & \textbf{22.2}$\pm$0.4 & \textbf{23.9}$\pm$0.2\\
+\uni{} & 34.2$\pm$0.8 & 34.6$\pm$0.4 & 36.7$\pm$0.6 & 37.7$\pm$0.5\\
+UniTTA-BDN & 36.3$\pm$0.4 & 38.1$\pm$0.4 & 39.3$\pm$0.6 & 41.1$\pm$0.3\\
+TRIBE$^\dagger$ & 41.6$\pm$0.6 & 38.5$\pm$0.4 & 43.6$\pm$0.3 & 41.4$\pm$0.3\\
+CASTER & 56.7$\pm$0.1 & 56.8$\pm$0.2 & 56.9$\pm$0.1 & 56.9$\pm$0.1\\
+MemBN & 47.7$\pm$0.3 & 44.8$\pm$0.2 & 47.9$\pm$0.1 & 44.8$\pm$0.2\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

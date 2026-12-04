@@ -1,0 +1,119 @@
+{
+ "small_K6_d16_B64": {
+  "config": {
+   "K": 6,
+   "d": 16,
+   "k_max": 5,
+   "k0": 5,
+   "batch": 64,
+   "k_used": 5,
+   "map": "full",
+   "n_src_per_class": 600,
+   "n_batches": 40,
+   "tau": 0.8,
+   "source_head_error": 0.027777778450399637
+  },
+  "positive": {
+   "accept_rate": 1.0,
+   "certified_batches": 40,
+   "mean_cert_ratio": 0.23075422607123192,
+   "head": 50.15625,
+   "transport_no_gate": 0.625,
+   "caster_gate": 0.625
+  },
+  "negative": {
+   "accept_rate": 1.0,
+   "certified_batches": 40,
+   "mean_cert_ratio": 0.4111247969322839,
+   "head": 21.4453125,
+   "transport_no_gate": 21.09375,
+   "caster_gate": 21.09375
+  },
+  "correlated": {
+   "accept_rate": 1.0,
+   "certified_batches": 40,
+   "mean_cert_ratio": 0.39632414054749765,
+   "head": 56.9921875,
+   "transport_no_gate": 66.7578125,
+   "caster_gate": 66.7578125
+  }
+ },
+ "paper_K45_d128_B16": {
+  "config": {
+   "K": 45,
+   "d": 128,
+   "k_max": 64,
+   "k0": 44,
+   "batch": 16,
+   "k_used": 15,
+   "map": "diagonal",
+   "n_src_per_class": 200,
+   "n_batches": 40,
+   "tau": 0.8,
+   "source_head_error": 0.17777777975425124
+  },
+  "positive": {
+   "accept_rate": 0.0,
+   "certified_batches": 40,
+   "mean_cert_ratio": 2.1225578586044405,
+   "head": 67.96875,
+   "transport_no_gate": 24.21875,
+   "caster_gate": 67.96875
+  },
+  "negative": {
+   "accept_rate": 0.0,
+   "certified_batches": 40,
+   "mean_cert_ratio": 2.1309860534652465,
+   "head": 3.75,
+   "transport_no_gate": 24.0625,
+   "caster_gate": 3.75
+  },
+  "correlated": {
+   "accept_rate": 0.0,
+   "certified_batches": 40,
+   "mean_cert_ratio": 2.344063800614089,
+   "head": 62.65625,
+   "transport_no_gate": 83.125,
+   "caster_gate": 62.65625
+  }
+ },
+ "paper_K45_d128_B64": {
+  "config": {
+   "K": 45,
+   "d": 128,
+   "k_max": 64,
+   "k0": 44,
+   "batch": 64,
+   "k_used": 44,
+   "map": "diagonal",
+   "n_src_per_class": 200,
+   "n_batches": 40,
+   "tau": 0.8,
+   "source_head_error": 0.17777777975425124
+  },
+  "positive": {
+   "accept_rate": 0.0,
+   "certified_batches": 40,
+   "mean_cert_ratio": 1.3068483130500754,
+   "head": 65.5078125,
+   "transport_no_gate": 1.2890625,
+   "caster_gate": 65.5078125
+  },
+  "negative": {
+   "accept_rate": 0.0,
+   "certified_batches": 40,
+   "mean_cert_ratio": 1.3169066024055387,
+   "head": 3.75,
+   "transport_no_gate": 2.7734375,
+   "caster_gate": 3.75
+  },
+  "correlated": {
+   "accept_rate": 0.0,
+   "certified_batches": 40,
+   "mean_cert_ratio": 1.5656367745121007,
+   "head": 59.765625,
+   "transport_no_gate": 58.125,
+   "caster_gate": 59.765625
+  }
+ }
+}

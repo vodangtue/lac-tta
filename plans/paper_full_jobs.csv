@@ -1,0 +1,2563 @@
+block,method,stream,seed,arch,ckpt,tool,needs_big_gpu
+tab_selection+tab_val (VAL-SEL),tribe,V1L,0,resnet50,R50:5cea7ab58893,run.py,yes
+tab_selection+tab_val (VAL-SEL),tribe,V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),tribe,V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),tribe,V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),tribe:lr=0.0005,V1L,0,resnet50,R50:5cea7ab58893,run.py,yes
+tab_selection+tab_val (VAL-SEL),tribe:lr=0.0005,V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),tribe:lr=0.0005,V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),tribe:lr=0.0005,V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),tribe:lr=0.0001,V1L,0,resnet50,R50:5cea7ab58893,run.py,yes
+tab_selection+tab_val (VAL-SEL),tribe:lr=0.0001,V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),tribe:lr=0.0001,V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),tribe:lr=0.0001,V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),tribe,RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),tribe,RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),tribe,RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),tribe:lr=0.0005,RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),tribe:lr=0.0005,RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),tribe:lr=0.0005,RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),tribe:lr=0.0001,RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),tribe:lr=0.0001,RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),tribe:lr=0.0001,RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),caster,V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),caster,V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),caster,V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),caster,V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),caster:tau=0.5,V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),caster:tau=0.5,V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),caster:tau=0.5,V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),caster:tau=0.5,V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),caster:tau=1.5,V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),caster:tau=1.5,V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),caster:tau=1.5,V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),caster:tau=1.5,V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),caster,RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),caster,RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),caster,RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),caster:tau=0.5,RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),caster:tau=0.5,RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),caster:tau=0.5,RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),caster:tau=1.5,RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),caster:tau=1.5,RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),caster:tau=1.5,RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),unitta,V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),unitta,V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),unitta,V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),unitta,V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),unitta:gamma=0.05,V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),unitta:gamma=0.05,V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),unitta:gamma=0.05,V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),unitta:gamma=0.05,V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),unitta:gamma=0,V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),unitta:gamma=0,V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),unitta:gamma=0,V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),unitta:gamma=0,V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),unitta,RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),unitta,RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),unitta,RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),unitta:gamma=0.05,RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),unitta:gamma=0.05,RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),unitta:gamma=0.05,RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),unitta:gamma=0,RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),unitta:gamma=0,RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),unitta:gamma=0,RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lame,V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lame,V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lame,V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lame,V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lame:knn=3,V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lame:knn=3,V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lame:knn=3,V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lame:knn=3,V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"lame:affinity=knn,knn=5",V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"lame:affinity=knn,knn=5",V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"lame:affinity=knn,knn=5",V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"lame:affinity=knn,knn=5",V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"lame:affinity=knn,knn=3",V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"lame:affinity=knn,knn=3",V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"lame:affinity=knn,knn=3",V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"lame:affinity=knn,knn=3",V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"lame:affinity=knn,knn=1",V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"lame:affinity=knn,knn=1",V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"lame:affinity=knn,knn=1",V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"lame:affinity=knn,knn=1",V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lame,RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lame,RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lame,RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lame:knn=3,RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lame:knn=3,RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lame:knn=3,RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"lame:affinity=knn,knn=5",RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"lame:affinity=knn,knn=5",RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"lame:affinity=knn,knn=5",RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"lame:affinity=knn,knn=3",RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"lame:affinity=knn,knn=3",RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"lame:affinity=knn,knn=3",RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"lame:affinity=knn,knn=1",RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"lame:affinity=knn,knn=1",RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"lame:affinity=knn,knn=1",RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),tent,V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),tent,V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),tent,V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),tent,V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"tent:opt=sgd,lr=0.00025",V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"tent:opt=sgd,lr=0.00025",V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"tent:opt=sgd,lr=0.00025",V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"tent:opt=sgd,lr=0.00025",V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"tent:opt=sgd,lr=0.001",V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"tent:opt=sgd,lr=0.001",V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"tent:opt=sgd,lr=0.001",V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"tent:opt=sgd,lr=0.001",V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"tent:opt=adam,lr=0.0001",V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"tent:opt=adam,lr=0.0001",V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"tent:opt=adam,lr=0.0001",V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"tent:opt=adam,lr=0.0001",V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"tent:opt=adam,lr=0.001",V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"tent:opt=adam,lr=0.001",V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"tent:opt=adam,lr=0.001",V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"tent:opt=adam,lr=0.001",V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),tent,RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),tent,RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),tent,RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"tent:opt=sgd,lr=0.00025",RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"tent:opt=sgd,lr=0.00025",RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"tent:opt=sgd,lr=0.00025",RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"tent:opt=sgd,lr=0.001",RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"tent:opt=sgd,lr=0.001",RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"tent:opt=sgd,lr=0.001",RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"tent:opt=adam,lr=0.0001",RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"tent:opt=adam,lr=0.0001",RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"tent:opt=adam,lr=0.0001",RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"tent:opt=adam,lr=0.001",RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"tent:opt=adam,lr=0.001",RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"tent:opt=adam,lr=0.001",RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),eata,V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),eata,V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),eata,V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),eata,V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"eata:opt=sgd,lr=0.00025",V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"eata:opt=sgd,lr=0.00025",V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"eata:opt=sgd,lr=0.00025",V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"eata:opt=sgd,lr=0.00025",V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"eata:opt=sgd,lr=0.001",V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"eata:opt=sgd,lr=0.001",V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"eata:opt=sgd,lr=0.001",V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"eata:opt=sgd,lr=0.001",V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"eata:opt=adam,lr=0.0001",V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"eata:opt=adam,lr=0.0001",V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"eata:opt=adam,lr=0.0001",V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"eata:opt=adam,lr=0.0001",V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"eata:opt=adam,lr=0.001",V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"eata:opt=adam,lr=0.001",V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"eata:opt=adam,lr=0.001",V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"eata:opt=adam,lr=0.001",V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),eata,RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),eata,RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),eata,RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"eata:opt=sgd,lr=0.00025",RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"eata:opt=sgd,lr=0.00025",RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"eata:opt=sgd,lr=0.00025",RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"eata:opt=sgd,lr=0.001",RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"eata:opt=sgd,lr=0.001",RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"eata:opt=sgd,lr=0.001",RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"eata:opt=adam,lr=0.0001",RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"eata:opt=adam,lr=0.0001",RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"eata:opt=adam,lr=0.0001",RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"eata:opt=adam,lr=0.001",RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"eata:opt=adam,lr=0.001",RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"eata:opt=adam,lr=0.001",RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),sar,V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),sar,V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),sar,V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),sar,V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),sar:lr=0.00025,V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),sar:lr=0.00025,V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),sar:lr=0.00025,V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),sar:lr=0.00025,V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),sar:lr=0.001,V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),sar:lr=0.001,V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),sar:lr=0.001,V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),sar:lr=0.001,V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),sar,RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),sar,RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),sar,RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),sar:lr=0.00025,RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),sar:lr=0.00025,RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),sar:lr=0.00025,RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),sar:lr=0.001,RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),sar:lr=0.001,RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),sar:lr=0.001,RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),roid,V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),roid,V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),roid,V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),roid,V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"roid:opt=sgd,lr=0.00025",V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"roid:opt=sgd,lr=0.00025",V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"roid:opt=sgd,lr=0.00025",V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"roid:opt=sgd,lr=0.00025",V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"roid:opt=sgd,lr=0.001",V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"roid:opt=sgd,lr=0.001",V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"roid:opt=sgd,lr=0.001",V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"roid:opt=sgd,lr=0.001",V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"roid:opt=adam,lr=0.0001",V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"roid:opt=adam,lr=0.0001",V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"roid:opt=adam,lr=0.0001",V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"roid:opt=adam,lr=0.0001",V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"roid:opt=adam,lr=0.001",V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"roid:opt=adam,lr=0.001",V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"roid:opt=adam,lr=0.001",V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"roid:opt=adam,lr=0.001",V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),roid,RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),roid,RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),roid,RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"roid:opt=sgd,lr=0.00025",RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"roid:opt=sgd,lr=0.00025",RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"roid:opt=sgd,lr=0.00025",RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"roid:opt=sgd,lr=0.001",RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"roid:opt=sgd,lr=0.001",RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"roid:opt=sgd,lr=0.001",RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"roid:opt=adam,lr=0.0001",RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"roid:opt=adam,lr=0.0001",RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"roid:opt=adam,lr=0.0001",RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"roid:opt=adam,lr=0.001",RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"roid:opt=adam,lr=0.001",RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"roid:opt=adam,lr=0.001",RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),reservoirtta,V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),reservoirtta,V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),reservoirtta,V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),reservoirtta,V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"reservoirtta:opt=sgd,lr=0.00025",V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"reservoirtta:opt=sgd,lr=0.00025",V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"reservoirtta:opt=sgd,lr=0.00025",V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"reservoirtta:opt=sgd,lr=0.00025",V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"reservoirtta:opt=sgd,lr=0.001",V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"reservoirtta:opt=sgd,lr=0.001",V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"reservoirtta:opt=sgd,lr=0.001",V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"reservoirtta:opt=sgd,lr=0.001",V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"reservoirtta:opt=adam,lr=0.0001",V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"reservoirtta:opt=adam,lr=0.0001",V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"reservoirtta:opt=adam,lr=0.0001",V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"reservoirtta:opt=adam,lr=0.0001",V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"reservoirtta:opt=adam,lr=0.001",V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"reservoirtta:opt=adam,lr=0.001",V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"reservoirtta:opt=adam,lr=0.001",V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"reservoirtta:opt=adam,lr=0.001",V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),reservoirtta,RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),reservoirtta,RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),reservoirtta,RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"reservoirtta:opt=sgd,lr=0.00025",RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"reservoirtta:opt=sgd,lr=0.00025",RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"reservoirtta:opt=sgd,lr=0.00025",RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"reservoirtta:opt=sgd,lr=0.001",RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"reservoirtta:opt=sgd,lr=0.001",RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"reservoirtta:opt=sgd,lr=0.001",RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"reservoirtta:opt=adam,lr=0.0001",RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"reservoirtta:opt=adam,lr=0.0001",RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"reservoirtta:opt=adam,lr=0.0001",RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"reservoirtta:opt=adam,lr=0.001",RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"reservoirtta:opt=adam,lr=0.001",RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"reservoirtta:opt=adam,lr=0.001",RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),rotta,V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),rotta,V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),rotta,V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),rotta,V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"rotta:opt=adam,lr=0.0001",V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"rotta:opt=adam,lr=0.0001",V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"rotta:opt=adam,lr=0.0001",V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"rotta:opt=adam,lr=0.0001",V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"rotta:opt=sgd,lr=0.0001",V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"rotta:opt=sgd,lr=0.0001",V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"rotta:opt=sgd,lr=0.0001",V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"rotta:opt=sgd,lr=0.0001",V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"rotta:opt=sgd,lr=0.00025",V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"rotta:opt=sgd,lr=0.00025",V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"rotta:opt=sgd,lr=0.00025",V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"rotta:opt=sgd,lr=0.00025",V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"rotta:opt=sgd,lr=0.001",V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"rotta:opt=sgd,lr=0.001",V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"rotta:opt=sgd,lr=0.001",V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"rotta:opt=sgd,lr=0.001",V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),rotta,RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),rotta,RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),rotta,RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"rotta:opt=adam,lr=0.0001",RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"rotta:opt=adam,lr=0.0001",RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"rotta:opt=adam,lr=0.0001",RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"rotta:opt=sgd,lr=0.0001",RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"rotta:opt=sgd,lr=0.0001",RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"rotta:opt=sgd,lr=0.0001",RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"rotta:opt=sgd,lr=0.00025",RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"rotta:opt=sgd,lr=0.00025",RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"rotta:opt=sgd,lr=0.00025",RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"rotta:opt=sgd,lr=0.001",RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"rotta:opt=sgd,lr=0.001",RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"rotta:opt=sgd,lr=0.001",RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac,V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac,V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac,V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac,V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:state_p=em,V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:state_p=em,V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:state_p=em,V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:state_p=em,V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:state_p=uniform,V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:state_p=uniform,V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:state_p=uniform,V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:state_p=uniform,V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:amax=1.5,V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:amax=1.5,V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:amax=1.5,V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:amax=1.5,V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:amax=3,V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:amax=3,V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:amax=3,V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:amax=3,V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:amax=4,V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:amax=4,V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:amax=4,V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:amax=4,V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"lac:state_p=em,amax=4",V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"lac:state_p=em,amax=4",V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"lac:state_p=em,amax=4",V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"lac:state_p=em,amax=4",V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:out_p=state,V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:out_p=state,V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:out_p=state,V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:out_p=state,V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:out_p=mean,V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:out_p=mean,V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:out_p=mean,V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:out_p=mean,V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:out_p=uniform,V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:out_p=uniform,V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:out_p=uniform,V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:out_p=uniform,V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:alpha=16,V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:alpha=16,V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:alpha=16,V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:alpha=16,V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:amax_out=2,V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:amax_out=2,V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:amax_out=2,V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:amax_out=2,V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:w=0.75,V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:w=0.75,V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:w=0.75,V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:w=0.75,V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:w=0.5,V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:w=0.5,V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:w=0.5,V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:w=0.5,V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:prior=0,V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:prior=0,V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:prior=0,V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:prior=0,V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac,RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac,RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac,RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:state_p=em,RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:state_p=em,RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:state_p=em,RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:state_p=uniform,RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:state_p=uniform,RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:state_p=uniform,RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:amax=1.5,RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:amax=1.5,RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:amax=1.5,RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:amax=3,RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:amax=3,RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:amax=3,RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:amax=4,RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:amax=4,RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:amax=4,RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"lac:state_p=em,amax=4",RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"lac:state_p=em,amax=4",RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),"lac:state_p=em,amax=4",RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:out_p=state,RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:out_p=state,RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:out_p=state,RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:out_p=mean,RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:out_p=mean,RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:out_p=mean,RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:out_p=uniform,RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:out_p=uniform,RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:out_p=uniform,RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:alpha=16,RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:alpha=16,RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:alpha=16,RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:amax_out=2,RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:amax_out=2,RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:amax_out=2,RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:w=0.75,RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:w=0.75,RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:w=0.75,RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:w=0.5,RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:w=0.5,RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:w=0.5,RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:prior=0,RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:prior=0,RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac:prior=0,RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac_mem,V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac_mem,V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac_mem,V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac_mem,V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac_mem:w=1,V1L,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac_mem:w=1,V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac_mem:w=1,V4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac_mem:w=1,V5,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac_mem,RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac_mem,RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac_mem,RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac_mem:w=1,RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac_mem:w=1,RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_selection+tab_val (VAL-SEL),lac_mem:w=1,RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),source,S1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),source,S1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),source,S1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),source,S3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),source,S3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),source,S3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),source,S4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),source,S4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),source,S4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),source,D1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),source,D1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),source,D1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),source,D2,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),source,D2,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),source,D2,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),source,D3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),source,D3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),source,D3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),source,D4-i,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),source,D4-i,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),source,D4-i,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),source,D4-s64,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),source,D4-s64,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),source,D4-s64,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),source,D4-s16,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),source,D4-s16,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),source,D4-s16,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),source,X1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),source,X1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),source,X1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),source,X3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),source,X3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),source,X3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),source,X4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),source,X4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),source,X4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bn,S1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bn,S1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bn,S1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bn,S3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bn,S3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bn,S3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bn,S4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bn,S4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bn,S4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bn,D1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bn,D1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bn,D1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bn,D2,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bn,D2,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bn,D2,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bn,D3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bn,D3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bn,D3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bn,D4-i,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bn,D4-i,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bn,D4-i,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bn,D4-s64,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bn,D4-s64,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bn,D4-s64,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bn,D4-s16,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bn,D4-s16,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bn,D4-s16,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bn,X1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bn,X1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bn,X1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bn,X3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bn,X3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bn,X3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bn,X4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bn,X4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bn,X4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),alpha_bn,S1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),alpha_bn,S1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),alpha_bn,S1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),alpha_bn,S3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),alpha_bn,S3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),alpha_bn,S3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),alpha_bn,S4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),alpha_bn,S4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),alpha_bn,S4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),alpha_bn,D1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),alpha_bn,D1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),alpha_bn,D1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),alpha_bn,D2,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),alpha_bn,D2,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),alpha_bn,D2,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),alpha_bn,D3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),alpha_bn,D3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),alpha_bn,D3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),alpha_bn,D4-i,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),alpha_bn,D4-i,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),alpha_bn,D4-i,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),alpha_bn,D4-s64,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),alpha_bn,D4-s64,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),alpha_bn,D4-s64,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),alpha_bn,D4-s16,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),alpha_bn,D4-s16,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),alpha_bn,D4-s16,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),alpha_bn,X1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),alpha_bn,X1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),alpha_bn,X1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),alpha_bn,X3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),alpha_bn,X3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),alpha_bn,X3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),alpha_bn,X4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),alpha_bn,X4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),alpha_bn,X4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tent,S1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tent,S1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tent,S1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tent,S3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tent,S3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tent,S3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tent,S4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tent,S4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tent,S4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tent,D1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tent,D1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tent,D1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tent,D2,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tent,D2,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tent,D2,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tent,D3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tent,D3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tent,D3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tent,D4-i,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tent,D4-i,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tent,D4-i,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tent,D4-s64,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tent,D4-s64,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tent,D4-s64,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tent,D4-s16,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tent,D4-s16,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tent,D4-s16,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tent,X1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tent,X1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tent,X1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tent,X3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tent,X3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tent,X3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tent,X4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tent,X4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tent,X4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),eata,S1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),eata,S1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),eata,S1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),eata,S3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),eata,S3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),eata,S3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),eata,S4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),eata,S4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),eata,S4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),eata,D1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),eata,D1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),eata,D1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),eata,D2,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),eata,D2,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),eata,D2,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),eata,D3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),eata,D3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),eata,D3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),eata,D4-i,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),eata,D4-i,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),eata,D4-i,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),eata,D4-s64,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),eata,D4-s64,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),eata,D4-s64,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),eata,D4-s16,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),eata,D4-s16,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),eata,D4-s16,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),eata,X1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),eata,X1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),eata,X1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),eata,X3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),eata,X3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),eata,X3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),eata,X4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),eata,X4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),eata,X4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),sar,S1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),sar,S1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),sar,S1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),sar,S3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),sar,S3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),sar,S3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),sar,S4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),sar,S4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),sar,S4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),sar,D1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),sar,D1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),sar,D1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),sar,D2,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),sar,D2,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),sar,D2,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),sar,D3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),sar,D3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),sar,D3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),sar,D4-i,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),sar,D4-i,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),sar,D4-i,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),sar,D4-s64,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),sar,D4-s64,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),sar,D4-s64,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),sar,D4-s16,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),sar,D4-s16,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),sar,D4-s16,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),sar,X1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),sar,X1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),sar,X1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),sar,X3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),sar,X3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),sar,X3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),sar,X4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),sar,X4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),sar,X4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),roid,S1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),roid,S1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),roid,S1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),roid,S3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),roid,S3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),roid,S3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),roid,S4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),roid,S4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),roid,S4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),roid,D1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),roid,D1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),roid,D1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),roid,D2,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),roid,D2,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),roid,D2,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),roid,D3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),roid,D3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),roid,D3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),roid,D4-i,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),roid,D4-i,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),roid,D4-i,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),roid,D4-s64,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),roid,D4-s64,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),roid,D4-s64,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),roid,D4-s16,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),roid,D4-s16,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),roid,D4-s16,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),roid,X1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),roid,X1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),roid,X1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),roid,X3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),roid,X3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),roid,X3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),roid,X4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),roid,X4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),roid,X4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),reservoirtta,S1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),reservoirtta,S1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),reservoirtta,S1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),reservoirtta,S3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),reservoirtta,S3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),reservoirtta,S3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),reservoirtta,S4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),reservoirtta,S4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),reservoirtta,S4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),reservoirtta,D1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),reservoirtta,D1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),reservoirtta,D1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),reservoirtta,D2,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),reservoirtta,D2,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),reservoirtta,D2,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),reservoirtta,D3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),reservoirtta,D3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),reservoirtta,D3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),reservoirtta,D4-i,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),reservoirtta,D4-i,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),reservoirtta,D4-i,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),reservoirtta,D4-s64,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),reservoirtta,D4-s64,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),reservoirtta,D4-s64,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),reservoirtta,D4-s16,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),reservoirtta,D4-s16,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),reservoirtta,D4-s16,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),reservoirtta,X1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),reservoirtta,X1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),reservoirtta,X1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),reservoirtta,X3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),reservoirtta,X3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),reservoirtta,X3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),reservoirtta,X4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),reservoirtta,X4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),reservoirtta,X4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),rotta,S1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),rotta,S1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),rotta,S1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),rotta,S3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),rotta,S3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),rotta,S3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),rotta,S4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),rotta,S4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),rotta,S4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),rotta,D1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),rotta,D1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),rotta,D1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),rotta,D2,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),rotta,D2,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),rotta,D2,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),rotta,D3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),rotta,D3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),rotta,D3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),rotta,D4-i,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),rotta,D4-i,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),rotta,D4-i,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),rotta,D4-s64,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),rotta,D4-s64,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),rotta,D4-s64,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),rotta,D4-s16,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),rotta,D4-s16,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),rotta,D4-s16,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),rotta,X1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),rotta,X1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),rotta,X1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),rotta,X3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),rotta,X3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),rotta,X3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),rotta,X4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),rotta,X4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),rotta,X4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unmix,S1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unmix,S1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unmix,S1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unmix,S3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unmix,S3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unmix,S3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unmix,S4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unmix,S4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unmix,S4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unmix,D1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unmix,D1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unmix,D1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unmix,D2,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unmix,D2,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unmix,D2,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unmix,D3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unmix,D3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unmix,D3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unmix,D4-i,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unmix,D4-i,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unmix,D4-i,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unmix,D4-s64,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unmix,D4-s64,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unmix,D4-s64,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unmix,D4-s16,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unmix,D4-s16,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unmix,D4-s16,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unmix,X1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unmix,X1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unmix,X1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unmix,X3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unmix,X3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unmix,X3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unmix,X4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unmix,X4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unmix,X4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),"lame:affinity=knn,knn=3",S1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),"lame:affinity=knn,knn=3",S1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),"lame:affinity=knn,knn=3",S1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),"lame:affinity=knn,knn=3",S3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),"lame:affinity=knn,knn=3",S3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),"lame:affinity=knn,knn=3",S3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),"lame:affinity=knn,knn=3",S4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),"lame:affinity=knn,knn=3",S4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),"lame:affinity=knn,knn=3",S4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),"lame:affinity=knn,knn=3",D1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),"lame:affinity=knn,knn=3",D1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),"lame:affinity=knn,knn=3",D1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),"lame:affinity=knn,knn=3",D2,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),"lame:affinity=knn,knn=3",D2,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),"lame:affinity=knn,knn=3",D2,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),"lame:affinity=knn,knn=3",D3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),"lame:affinity=knn,knn=3",D3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),"lame:affinity=knn,knn=3",D3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),"lame:affinity=knn,knn=3",D4-i,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),"lame:affinity=knn,knn=3",D4-i,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),"lame:affinity=knn,knn=3",D4-i,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),"lame:affinity=knn,knn=3",D4-s64,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),"lame:affinity=knn,knn=3",D4-s64,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),"lame:affinity=knn,knn=3",D4-s64,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),"lame:affinity=knn,knn=3",D4-s16,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),"lame:affinity=knn,knn=3",D4-s16,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),"lame:affinity=knn,knn=3",D4-s16,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),"lame:affinity=knn,knn=3",X1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),"lame:affinity=knn,knn=3",X1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),"lame:affinity=knn,knn=3",X1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),"lame:affinity=knn,knn=3",X3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),"lame:affinity=knn,knn=3",X3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),"lame:affinity=knn,knn=3",X3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),"lame:affinity=knn,knn=3",X4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),"lame:affinity=knn,knn=3",X4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),"lame:affinity=knn,knn=3",X4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bbn_v5,S1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bbn_v5,S1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bbn_v5,S1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bbn_v5,S3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bbn_v5,S3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bbn_v5,S3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bbn_v5,S4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bbn_v5,S4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bbn_v5,S4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bbn_v5,D1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bbn_v5,D1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bbn_v5,D1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bbn_v5,D2,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bbn_v5,D2,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bbn_v5,D2,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bbn_v5,D3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bbn_v5,D3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bbn_v5,D3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bbn_v5,D4-i,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bbn_v5,D4-i,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bbn_v5,D4-i,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bbn_v5,D4-s64,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bbn_v5,D4-s64,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bbn_v5,D4-s64,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bbn_v5,D4-s16,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bbn_v5,D4-s16,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bbn_v5,D4-s16,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bbn_v5,X1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bbn_v5,X1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bbn_v5,X1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bbn_v5,X3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bbn_v5,X3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bbn_v5,X3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bbn_v5,X4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bbn_v5,X4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),bbn_v5,X4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),membn,S1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),membn,S1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),membn,S1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),membn,S3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),membn,S3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),membn,S3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),membn,S4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),membn,S4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),membn,S4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),membn,D1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),membn,D1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),membn,D1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),membn,D2,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),membn,D2,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),membn,D2,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),membn,D3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),membn,D3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),membn,D3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),membn,D4-i,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),membn,D4-i,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),membn,D4-i,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),membn,D4-s64,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),membn,D4-s64,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),membn,D4-s64,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),membn,D4-s16,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),membn,D4-s16,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),membn,D4-s16,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),membn,X1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),membn,X1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),membn,X1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),membn,X3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),membn,X3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),membn,X3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),membn,X4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),membn,X4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),membn,X4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta_bdn,S1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta_bdn,S1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta_bdn,S1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta_bdn,S3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta_bdn,S3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta_bdn,S3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta_bdn,S4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta_bdn,S4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta_bdn,S4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta_bdn,D1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta_bdn,D1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta_bdn,D1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta_bdn,D2,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta_bdn,D2,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta_bdn,D2,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta_bdn,D3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta_bdn,D3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta_bdn,D3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta_bdn,D4-i,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta_bdn,D4-i,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta_bdn,D4-i,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta_bdn,D4-s64,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta_bdn,D4-s64,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta_bdn,D4-s64,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta_bdn,D4-s16,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta_bdn,D4-s16,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta_bdn,D4-s16,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta_bdn,X1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta_bdn,X1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta_bdn,X1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta_bdn,X3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta_bdn,X3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta_bdn,X3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta_bdn,X4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta_bdn,X4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta_bdn,X4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta,S1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta,S1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta,S1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta,S3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta,S3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta,S3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta,S4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta,S4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta,S4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta,D1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta,D1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta,D1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta,D2,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta,D2,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta,D2,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta,D3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta,D3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta,D3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta,D4-i,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta,D4-i,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta,D4-i,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta,D4-s64,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta,D4-s64,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta,D4-s64,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta,D4-s16,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta,D4-s16,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta,D4-s16,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta,X1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta,X1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta,X1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta,X3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta,X3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta,X3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta,X4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta,X4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta,X4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta:gamma=0,S1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta:gamma=0,S1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta:gamma=0,S1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta:gamma=0,S3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta:gamma=0,S3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta:gamma=0,S3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta:gamma=0,S4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta:gamma=0,S4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta:gamma=0,S4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta:gamma=0,D1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta:gamma=0,D1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta:gamma=0,D1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta:gamma=0,D2,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta:gamma=0,D2,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta:gamma=0,D2,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta:gamma=0,D3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta:gamma=0,D3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta:gamma=0,D3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta:gamma=0,D4-i,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta:gamma=0,D4-i,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta:gamma=0,D4-i,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta:gamma=0,D4-s64,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta:gamma=0,D4-s64,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta:gamma=0,D4-s64,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta:gamma=0,D4-s16,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta:gamma=0,D4-s16,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta:gamma=0,D4-s16,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta:gamma=0,X1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta:gamma=0,X1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta:gamma=0,X1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta:gamma=0,X3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta:gamma=0,X3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta:gamma=0,X3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta:gamma=0,X4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta:gamma=0,X4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),unitta:gamma=0,X4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tribe,S1,0,resnet50,R50:5cea7ab58893,run.py,yes
+tab_lac_main (MAIN),tribe,S1,1,resnet50,R50:5cea7ab58893,run.py,yes
+tab_lac_main (MAIN),tribe,S1,2,resnet50,R50:5cea7ab58893,run.py,yes
+tab_lac_main (MAIN),tribe,S3,0,resnet50,R50:5cea7ab58893,run.py,yes
+tab_lac_main (MAIN),tribe,S3,1,resnet50,R50:5cea7ab58893,run.py,yes
+tab_lac_main (MAIN),tribe,S3,2,resnet50,R50:5cea7ab58893,run.py,yes
+tab_lac_main (MAIN),tribe,S4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tribe,S4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tribe,S4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tribe,D1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tribe,D1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tribe,D1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tribe,D2,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tribe,D2,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tribe,D2,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tribe,D3,0,resnet50,R50:5cea7ab58893,run.py,yes
+tab_lac_main (MAIN),tribe,D3,1,resnet50,R50:5cea7ab58893,run.py,yes
+tab_lac_main (MAIN),tribe,D3,2,resnet50,R50:5cea7ab58893,run.py,yes
+tab_lac_main (MAIN),tribe,D4-i,0,resnet50,R50:5cea7ab58893,run.py,yes
+tab_lac_main (MAIN),tribe,D4-i,1,resnet50,R50:5cea7ab58893,run.py,yes
+tab_lac_main (MAIN),tribe,D4-i,2,resnet50,R50:5cea7ab58893,run.py,yes
+tab_lac_main (MAIN),tribe,D4-s64,0,resnet50,R50:5cea7ab58893,run.py,yes
+tab_lac_main (MAIN),tribe,D4-s64,1,resnet50,R50:5cea7ab58893,run.py,yes
+tab_lac_main (MAIN),tribe,D4-s64,2,resnet50,R50:5cea7ab58893,run.py,yes
+tab_lac_main (MAIN),tribe,D4-s16,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tribe,D4-s16,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tribe,D4-s16,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tribe,X1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tribe,X1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tribe,X1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tribe,X3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tribe,X3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tribe,X3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tribe,X4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tribe,X4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),tribe,X4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),caster,S1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),caster,S1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),caster,S1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),caster,S3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),caster,S3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),caster,S3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),caster,S4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),caster,S4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),caster,S4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),caster,D1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),caster,D1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),caster,D1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),caster,D2,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),caster,D2,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),caster,D2,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),caster,D3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),caster,D3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),caster,D3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),caster,D4-i,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),caster,D4-i,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),caster,D4-i,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),caster,D4-s64,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),caster,D4-s64,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),caster,D4-s64,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),caster,D4-s16,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),caster,D4-s16,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),caster,D4-s16,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),caster,X1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),caster,X1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),caster,X1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),caster,X3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),caster,X3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),caster,X3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),caster,X4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),caster,X4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),caster,X4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),lac,S1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),lac,S1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),lac,S1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),lac,S3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),lac,S3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),lac,S3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),lac,S4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),lac,S4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),lac,S4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),lac,D1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),lac,D1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),lac,D1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),lac,D2,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),lac,D2,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),lac,D2,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),lac,D3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),lac,D3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),lac,D3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),lac,D4-i,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),lac,D4-i,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),lac,D4-i,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),lac,D4-s64,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),lac,D4-s64,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),lac,D4-s64,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),lac,D4-s16,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),lac,D4-s16,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),lac,D4-s16,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),lac,X1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),lac,X1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),lac,X1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),lac,X3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),lac,X3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),lac,X3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),lac,X4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),lac,X4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_lac_main (MAIN),lac,X4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:prior=0,S1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:prior=0,S1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:prior=0,S1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:prior=0,S3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:prior=0,S3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:prior=0,S3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:prior=0,S4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:prior=0,S4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:prior=0,S4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:prior=0,D1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:prior=0,D1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:prior=0,D1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:prior=0,D2,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:prior=0,D2,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:prior=0,D2,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:prior=0,D3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:prior=0,D3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:prior=0,D3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:prior=0,D4-i,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:prior=0,D4-i,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:prior=0,D4-i,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:prior=0,D4-s64,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:prior=0,D4-s64,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:prior=0,D4-s64,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:prior=0,D4-s16,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:prior=0,D4-s16,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:prior=0,D4-s16,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:prior=0,X1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:prior=0,X1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:prior=0,X1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:prior=0,X3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:prior=0,X3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:prior=0,X3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:prior=0,X4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:prior=0,X4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:prior=0,X4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:out_p=state,S1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:out_p=state,S1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:out_p=state,S1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:out_p=state,S3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:out_p=state,S3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:out_p=state,S3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:out_p=state,S4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:out_p=state,S4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:out_p=state,S4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:out_p=state,D1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:out_p=state,D1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:out_p=state,D1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:out_p=state,D2,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:out_p=state,D2,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:out_p=state,D2,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:out_p=state,D3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:out_p=state,D3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:out_p=state,D3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:out_p=state,D4-i,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:out_p=state,D4-i,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:out_p=state,D4-i,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:out_p=state,D4-s64,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:out_p=state,D4-s64,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:out_p=state,D4-s64,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:out_p=state,D4-s16,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:out_p=state,D4-s16,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:out_p=state,D4-s16,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:out_p=state,X1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:out_p=state,X1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:out_p=state,X1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:out_p=state,X3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:out_p=state,X3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:out_p=state,X3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:out_p=state,X4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:out_p=state,X4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac:out_p=state,X4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,"lac:state_p=uniform,out_p=state",S1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,"lac:state_p=uniform,out_p=state",S1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,"lac:state_p=uniform,out_p=state",S1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,"lac:state_p=uniform,out_p=state",S3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,"lac:state_p=uniform,out_p=state",S3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,"lac:state_p=uniform,out_p=state",S3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,"lac:state_p=uniform,out_p=state",S4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,"lac:state_p=uniform,out_p=state",S4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,"lac:state_p=uniform,out_p=state",S4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,"lac:state_p=uniform,out_p=state",D1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,"lac:state_p=uniform,out_p=state",D1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,"lac:state_p=uniform,out_p=state",D1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,"lac:state_p=uniform,out_p=state",D2,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,"lac:state_p=uniform,out_p=state",D2,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,"lac:state_p=uniform,out_p=state",D2,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,"lac:state_p=uniform,out_p=state",D3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,"lac:state_p=uniform,out_p=state",D3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,"lac:state_p=uniform,out_p=state",D3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,"lac:state_p=uniform,out_p=state",D4-i,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,"lac:state_p=uniform,out_p=state",D4-i,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,"lac:state_p=uniform,out_p=state",D4-i,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,"lac:state_p=uniform,out_p=state",D4-s64,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,"lac:state_p=uniform,out_p=state",D4-s64,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,"lac:state_p=uniform,out_p=state",D4-s64,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,"lac:state_p=uniform,out_p=state",D4-s16,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,"lac:state_p=uniform,out_p=state",D4-s16,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,"lac:state_p=uniform,out_p=state",D4-s16,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,"lac:state_p=uniform,out_p=state",X1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,"lac:state_p=uniform,out_p=state",X1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,"lac:state_p=uniform,out_p=state",X1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,"lac:state_p=uniform,out_p=state",X3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,"lac:state_p=uniform,out_p=state",X3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,"lac:state_p=uniform,out_p=state",X3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,"lac:state_p=uniform,out_p=state",X4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,"lac:state_p=uniform,out_p=state",X4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,"lac:state_p=uniform,out_p=state",X4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac_mem,S1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac_mem,S1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac_mem,S1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac_mem,S3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac_mem,S3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac_mem,S3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac_mem,S4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac_mem,S4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac_mem,S4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac_mem,D1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac_mem,D1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac_mem,D1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac_mem,D2,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac_mem,D2,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac_mem,D2,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac_mem,D3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac_mem,D3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac_mem,D3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac_mem,D4-i,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac_mem,D4-i,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac_mem,D4-i,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac_mem,D4-s64,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac_mem,D4-s64,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac_mem,D4-s64,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac_mem,D4-s16,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac_mem,D4-s16,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac_mem,D4-s16,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac_mem,X1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac_mem,X1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac_mem,X1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac_mem,X3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac_mem,X3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac_mem,X3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac_mem,X4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac_mem,X4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_abl,lac_mem,X4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,lac:state_p=em,D1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,lac:state_p=em,D1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,lac:state_p=em,D1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,lac:state_p=em,S3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,lac:state_p=em,S3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,lac:state_p=em,S3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,lac:state_p=em,S4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,lac:state_p=em,S4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,lac:state_p=em,S4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,lac:state_p=em,D4-s16,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,lac:state_p=em,D4-s16,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,lac:state_p=em,D4-s16,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,lac:state_p=em,X1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,lac:state_p=em,X1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,lac:state_p=em,X1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,lac:state_p=em,X3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,lac:state_p=em,X3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,lac:state_p=em,X3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,lac:state_p=em,X4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,lac:state_p=em,X4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,lac:state_p=em,X4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,lac:amax=4,D1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,lac:amax=4,D1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,lac:amax=4,D1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,lac:amax=4,S3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,lac:amax=4,S3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,lac:amax=4,S3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,lac:amax=4,S4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,lac:amax=4,S4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,lac:amax=4,S4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,lac:amax=4,D4-s16,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,lac:amax=4,D4-s16,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,lac:amax=4,D4-s16,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,lac:amax=4,X1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,lac:amax=4,X1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,lac:amax=4,X1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,lac:amax=4,X3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,lac:amax=4,X3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,lac:amax=4,X3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,lac:amax=4,X4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,lac:amax=4,X4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,lac:amax=4,X4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,"lac:state_p=em,amax=4",D1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,"lac:state_p=em,amax=4",D1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,"lac:state_p=em,amax=4",D1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,"lac:state_p=em,amax=4",S3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,"lac:state_p=em,amax=4",S3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,"lac:state_p=em,amax=4",S3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,"lac:state_p=em,amax=4",S4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,"lac:state_p=em,amax=4",S4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,"lac:state_p=em,amax=4",S4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,"lac:state_p=em,amax=4",D4-s16,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,"lac:state_p=em,amax=4",D4-s16,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,"lac:state_p=em,amax=4",D4-s16,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,"lac:state_p=em,amax=4",X1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,"lac:state_p=em,amax=4",X1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,"lac:state_p=em,amax=4",X1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,"lac:state_p=em,amax=4",X3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,"lac:state_p=em,amax=4",X3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,"lac:state_p=em,amax=4",X3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,"lac:state_p=em,amax=4",X4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,"lac:state_p=em,amax=4",X4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_2x2,"lac:state_p=em,amax=4",X4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:w=0.75,S3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:w=0.75,S3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:w=0.75,S3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:w=0.75,S4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:w=0.75,S4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:w=0.75,S4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:w=0.75,D4-s64,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:w=0.75,D4-s64,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:w=0.75,D4-s64,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:w=0.75,X1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:w=0.75,X1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:w=0.75,X1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:w=0.75,X3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:w=0.75,X3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:w=0.75,X3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:w=0.75,X4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:w=0.75,X4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:w=0.75,X4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:w=0.5,S3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:w=0.5,S3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:w=0.5,S3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:w=0.5,S4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:w=0.5,S4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:w=0.5,S4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:w=0.5,D4-s64,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:w=0.5,D4-s64,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:w=0.5,D4-s64,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:w=0.5,X1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:w=0.5,X1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:w=0.5,X1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:w=0.5,X3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:w=0.5,X3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:w=0.5,X3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:w=0.5,X4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:w=0.5,X4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:w=0.5,X4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:amax=1.5,S3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:amax=1.5,S3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:amax=1.5,S3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:amax=1.5,S4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:amax=1.5,S4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:amax=1.5,S4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:amax=1.5,D4-s64,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:amax=1.5,D4-s64,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:amax=1.5,D4-s64,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:amax=1.5,X1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:amax=1.5,X1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:amax=1.5,X1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:amax=1.5,X3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:amax=1.5,X3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:amax=1.5,X3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:amax=1.5,X4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:amax=1.5,X4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:amax=1.5,X4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:amax=3,S3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:amax=3,S3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:amax=3,S3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:amax=3,S4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:amax=3,S4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:amax=3,S4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:amax=3,D4-s64,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:amax=3,D4-s64,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:amax=3,D4-s64,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:amax=3,X1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:amax=3,X1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:amax=3,X1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:amax=3,X3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:amax=3,X3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:amax=3,X3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:amax=3,X4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:amax=3,X4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:amax=3,X4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:amax=4,D4-s64,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:amax=4,D4-s64,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sens,lac:amax=4,D4-s64,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,lac,XC-iid,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,lac,XC-iid,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,lac,XC-iid,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,lac,XC-dir0.3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,lac,XC-dir0.3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,lac,XC-dir0.3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,lac,XC-dir0.1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,lac,XC-dir0.1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,lac,XC-dir0.1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,lac,XC-dir0.01,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,lac,XC-dir0.01,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,lac,XC-dir0.01,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,lac,XC-sorted,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,lac,XC-sorted,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,lac,XC-sorted,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,bn,XC-iid,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,bn,XC-iid,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,bn,XC-iid,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,bn,XC-dir0.3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,bn,XC-dir0.3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,bn,XC-dir0.3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,bn,XC-dir0.1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,bn,XC-dir0.1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,bn,XC-dir0.1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,bn,XC-dir0.01,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,bn,XC-dir0.01,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,bn,XC-dir0.01,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,bn,XC-sorted,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,bn,XC-sorted,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,bn,XC-sorted,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,unitta:gamma=0,XC-iid,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,unitta:gamma=0,XC-iid,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,unitta:gamma=0,XC-iid,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,unitta:gamma=0,XC-dir0.3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,unitta:gamma=0,XC-dir0.3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,unitta:gamma=0,XC-dir0.3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,unitta:gamma=0,XC-dir0.1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,unitta:gamma=0,XC-dir0.1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,unitta:gamma=0,XC-dir0.1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,unitta:gamma=0,XC-dir0.01,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,unitta:gamma=0,XC-dir0.01,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,unitta:gamma=0,XC-dir0.01,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,unitta:gamma=0,XC-sorted,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,unitta:gamma=0,XC-sorted,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,unitta:gamma=0,XC-sorted,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,"lame:affinity=knn,knn=3",XC-iid,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,"lame:affinity=knn,knn=3",XC-iid,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,"lame:affinity=knn,knn=3",XC-iid,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,"lame:affinity=knn,knn=3",XC-dir0.3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,"lame:affinity=knn,knn=3",XC-dir0.3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,"lame:affinity=knn,knn=3",XC-dir0.3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,"lame:affinity=knn,knn=3",XC-dir0.1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,"lame:affinity=knn,knn=3",XC-dir0.1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,"lame:affinity=knn,knn=3",XC-dir0.1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,"lame:affinity=knn,knn=3",XC-dir0.01,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,"lame:affinity=knn,knn=3",XC-dir0.01,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,"lame:affinity=knn,knn=3",XC-dir0.01,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,"lame:affinity=knn,knn=3",XC-sorted,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,"lame:affinity=knn,knn=3",XC-sorted,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,"lame:affinity=knn,knn=3",XC-sorted,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,tribe,XC-iid,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,tribe,XC-iid,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,tribe,XC-iid,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,tribe,XC-dir0.3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,tribe,XC-dir0.3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,tribe,XC-dir0.3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,tribe,XC-dir0.1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,tribe,XC-dir0.1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,tribe,XC-dir0.1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,tribe,XC-dir0.01,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,tribe,XC-dir0.01,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,tribe,XC-dir0.01,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,tribe,XC-sorted,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,tribe,XC-sorted,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_sweep+fig_sweep,tribe,XC-sorted,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,source,H1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,source,H1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,source,H1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,source,H3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,source,H3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,source,H3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,source,H4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,source,H4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,source,H4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,source_ref,H1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,source_ref,H1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,source_ref,H1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,source_ref,H3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,source_ref,H3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,source_ref,H3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,source_ref,H4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,source_ref,H4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,source_ref,H4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,bn,H1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,bn,H1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,bn,H1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,bn,H3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,bn,H3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,bn,H3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,bn,H4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,bn,H4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,bn,H4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,unitta_bdn,H1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,unitta_bdn,H1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,unitta_bdn,H1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,unitta_bdn,H3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,unitta_bdn,H3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,unitta_bdn,H3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,unitta_bdn,H4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,unitta_bdn,H4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,unitta_bdn,H4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,unitta,H1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,unitta,H1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,unitta,H1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,unitta,H3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,unitta,H3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,unitta,H3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,unitta,H4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,unitta,H4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,unitta,H4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,unitta:gamma=0,H1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,unitta:gamma=0,H1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,unitta:gamma=0,H1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,unitta:gamma=0,H3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,unitta:gamma=0,H3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,unitta:gamma=0,H3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,unitta:gamma=0,H4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,unitta:gamma=0,H4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,unitta:gamma=0,H4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,tribe,H1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,tribe,H1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,tribe,H1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,tribe,H3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,tribe,H3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,tribe,H3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,tribe,H4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,tribe,H4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,tribe,H4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,caster,H1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,caster,H1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,caster,H1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,caster,H3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,caster,H3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,caster,H3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,caster,H4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,caster,H4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,caster,H4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,"lame:affinity=knn,knn=3",H1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,"lame:affinity=knn,knn=3",H1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,"lame:affinity=knn,knn=3",H1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,"lame:affinity=knn,knn=3",H3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,"lame:affinity=knn,knn=3",H3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,"lame:affinity=knn,knn=3",H3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,"lame:affinity=knn,knn=3",H4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,"lame:affinity=knn,knn=3",H4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,"lame:affinity=knn,knn=3",H4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,caster:gate=0,H1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,caster:gate=0,H1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,caster:gate=0,H1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,caster:gate=0,H3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,caster:gate=0,H3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,caster:gate=0,H3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,caster:gate=0,H4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,caster:gate=0,H4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,caster:gate=0,H4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,lac,H1,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,lac,H1,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,lac,H1,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,lac,H3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,lac,H3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,lac,H3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,lac,H4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,lac,H4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,lac,H4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_heldout,source,H1,0,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,source,H1,1,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,source,H1,2,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,source,H3,0,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,source,H3,1,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,source,H3,2,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,source,H4,0,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,source,H4,1,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,source,H4,2,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,source_ref,H1,0,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,source_ref,H1,1,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,source_ref,H1,2,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,source_ref,H3,0,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,source_ref,H3,1,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,source_ref,H3,2,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,source_ref,H4,0,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,source_ref,H4,1,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,source_ref,H4,2,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,bn,H1,0,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,bn,H1,1,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,bn,H1,2,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,bn,H3,0,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,bn,H3,1,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,bn,H3,2,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,bn,H4,0,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,bn,H4,1,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,bn,H4,2,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,unitta_bdn,H1,0,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,unitta_bdn,H1,1,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,unitta_bdn,H1,2,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,unitta_bdn,H3,0,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,unitta_bdn,H3,1,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,unitta_bdn,H3,2,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,unitta_bdn,H4,0,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,unitta_bdn,H4,1,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,unitta_bdn,H4,2,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,unitta,H1,0,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,unitta,H1,1,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,unitta,H1,2,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,unitta,H3,0,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,unitta,H3,1,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,unitta,H3,2,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,unitta,H4,0,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,unitta,H4,1,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,unitta,H4,2,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,unitta:gamma=0,H1,0,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,unitta:gamma=0,H1,1,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,unitta:gamma=0,H1,2,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,unitta:gamma=0,H3,0,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,unitta:gamma=0,H3,1,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,unitta:gamma=0,H3,2,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,unitta:gamma=0,H4,0,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,unitta:gamma=0,H4,1,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,unitta:gamma=0,H4,2,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,tribe,H1,0,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,tribe,H1,1,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,tribe,H1,2,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,tribe,H3,0,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,tribe,H3,1,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,tribe,H3,2,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,tribe,H4,0,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,tribe,H4,1,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,tribe,H4,2,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,caster,H1,0,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,caster,H1,1,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,caster,H1,2,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,caster,H3,0,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,caster,H3,1,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,caster,H3,2,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,caster,H4,0,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,caster,H4,1,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,caster,H4,2,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,"lame:affinity=knn,knn=3",H1,0,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,"lame:affinity=knn,knn=3",H1,1,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,"lame:affinity=knn,knn=3",H1,2,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,"lame:affinity=knn,knn=3",H3,0,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,"lame:affinity=knn,knn=3",H3,1,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,"lame:affinity=knn,knn=3",H3,2,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,"lame:affinity=knn,knn=3",H4,0,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,"lame:affinity=knn,knn=3",H4,1,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,"lame:affinity=knn,knn=3",H4,2,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,caster:gate=0,H1,0,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,caster:gate=0,H1,1,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,caster:gate=0,H1,2,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,caster:gate=0,H3,0,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,caster:gate=0,H3,1,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,caster:gate=0,H3,2,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,caster:gate=0,H4,0,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,caster:gate=0,H4,1,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,caster:gate=0,H4,2,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,lac,H1,0,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,lac,H1,1,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,lac,H1,2,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,lac,H3,0,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,lac,H3,1,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,lac,H3,2,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,lac,H4,0,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,lac,H4,1,resnet18,R18:8142a42d3495,run.py,no
+tab_heldout,lac,H4,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,source,X1,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,source,X1,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,source,X1,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,source,X3,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,source,X3,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,source,X3,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,source,X4,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,source,X4,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,source,X4,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,source,S1,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,source,S1,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,source,S1,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,source,S3,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,source,S3,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,source,S3,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,source,S4,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,source,S4,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,source,S4,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,source,D3,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,source,D3,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,source,D3,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,source,D4-s16,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,source,D4-s16,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,source,D4-s16,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,bn,X1,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,bn,X1,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,bn,X1,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,bn,X3,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,bn,X3,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,bn,X3,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,bn,X4,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,bn,X4,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,bn,X4,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,bn,S1,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,bn,S1,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,bn,S1,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,bn,S3,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,bn,S3,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,bn,S3,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,bn,S4,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,bn,S4,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,bn,S4,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,bn,D3,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,bn,D3,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,bn,D3,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,bn,D4-s16,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,bn,D4-s16,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,bn,D4-s16,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta_bdn,X1,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta_bdn,X1,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta_bdn,X1,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta_bdn,X3,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta_bdn,X3,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta_bdn,X3,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta_bdn,X4,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta_bdn,X4,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta_bdn,X4,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta_bdn,S1,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta_bdn,S1,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta_bdn,S1,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta_bdn,S3,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta_bdn,S3,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta_bdn,S3,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta_bdn,S4,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta_bdn,S4,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta_bdn,S4,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta_bdn,D3,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta_bdn,D3,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta_bdn,D3,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta_bdn,D4-s16,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta_bdn,D4-s16,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta_bdn,D4-s16,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta,X1,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta,X1,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta,X1,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta,X3,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta,X3,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta,X3,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta,X4,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta,X4,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta,X4,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta,S1,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta,S1,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta,S1,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta,S3,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta,S3,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta,S3,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta,S4,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta,S4,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta,S4,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta,D3,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta,D3,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta,D3,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta,D4-s16,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta,D4-s16,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,unitta,D4-s16,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,tribe,X1,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,tribe,X1,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,tribe,X1,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,tribe,X3,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,tribe,X3,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,tribe,X3,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,tribe,X4,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,tribe,X4,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,tribe,X4,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,tribe,S1,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,tribe,S1,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,tribe,S1,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,tribe,S3,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,tribe,S3,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,tribe,S3,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,tribe,S4,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,tribe,S4,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,tribe,S4,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,tribe,D3,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,tribe,D3,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,tribe,D3,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,tribe,D4-s16,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,tribe,D4-s16,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,tribe,D4-s16,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,caster,X1,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,caster,X1,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,caster,X1,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,caster,X3,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,caster,X3,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,caster,X3,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,caster,X4,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,caster,X4,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,caster,X4,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,caster,S1,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,caster,S1,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,caster,S1,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,caster,S3,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,caster,S3,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,caster,S3,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,caster,S4,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,caster,S4,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,caster,S4,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,caster,D3,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,caster,D3,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,caster,D3,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,caster,D4-s16,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,caster,D4-s16,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,caster,D4-s16,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,lac,X1,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,lac,X1,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,lac,X1,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,lac,X3,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,lac,X3,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,lac,X3,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,lac,X4,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,lac,X4,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,lac,X4,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,lac,S1,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,lac,S1,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,lac,S1,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,lac,S3,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,lac,S3,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,lac,S3,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,lac,S4,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,lac,S4,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,lac,S4,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,lac,D3,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,lac,D3,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,lac,D3,2,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,lac,D4-s16,0,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,lac,D4-s16,1,resnet18,R18:8142a42d3495,run.py,no
+tab_r18,lac,D4-s16,2,resnet18,R18:8142a42d3495,run.py,no
+tab_note,note,D2,0,resnet50,IABN-R50:7fcc567273b0,run.py,no
+tab_note,note,D2,1,resnet50,IABN-R50:7fcc567273b0,run.py,no
+tab_note,note,D2,2,resnet50,IABN-R50:7fcc567273b0,run.py,no
+tab_note,note,S4,0,resnet50,IABN-R50:7fcc567273b0,run.py,no
+tab_note,note,S4,1,resnet50,IABN-R50:7fcc567273b0,run.py,no
+tab_note,note,S4,2,resnet50,IABN-R50:7fcc567273b0,run.py,no
+tab_note,note,X3,0,resnet50,IABN-R50:7fcc567273b0,run.py,no
+tab_note,note,X3,1,resnet50,IABN-R50:7fcc567273b0,run.py,no
+tab_note,note,X3,2,resnet50,IABN-R50:7fcc567273b0,run.py,no
+tab_note,note,X4,0,resnet50,IABN-R50:7fcc567273b0,run.py,no
+tab_note,note,X4,1,resnet50,IABN-R50:7fcc567273b0,run.py,no
+tab_note,note,X4,2,resnet50,IABN-R50:7fcc567273b0,run.py,no
+tab_note,note,D2,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_note,note,D2,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_note,note,D2,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_note,note,S4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_note,note,S4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_note,note,S4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_note,note,X3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_note,note,X3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_note,note,X3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_controls,lac_oracle:oracle=both,D2,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_controls,lac_oracle:oracle=both,D2,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_controls,lac_oracle:oracle=both,D2,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_controls,lac_oracle:oracle=both,S4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_controls,lac_oracle:oracle=both,S4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_controls,lac_oracle:oracle=both,S4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_controls,lac_oracle:oracle=both,X3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_controls,lac_oracle:oracle=both,X3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_controls,lac_oracle:oracle=both,X3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_controls,ema_bn,D2,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_controls,ema_bn,D2,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_controls,ema_bn,D2,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_controls,ema_bn,S4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_controls,ema_bn,S4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_controls,ema_bn,S4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_controls,ema_bn,X3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_controls,ema_bn,X3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_controls,ema_bn,X3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_controls,ema_bn:prior=1,D2,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_controls,ema_bn:prior=1,D2,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_controls,ema_bn:prior=1,D2,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_controls,ema_bn:prior=1,S4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_controls,ema_bn:prior=1,S4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_controls,ema_bn:prior=1,S4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_controls,ema_bn:prior=1,X3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_controls,ema_bn:prior=1,X3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_controls,ema_bn:prior=1,X3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_mechlog,lac_log,D2,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_mechlog,lac_log,D2,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_mechlog,lac_log,D2,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_mechlog,lac_log,S4,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_mechlog,lac_log,S4,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_mechlog,lac_log,S4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_mechlog,lac_log,X3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_mechlog,lac_log,X3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_mechlog,lac_log,X3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_recal,source,V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_recal,source,V3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_recal,source,V3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_recal,source,RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_recal,source,RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_recal,source,RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_recal,source_ref,V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_recal,source_ref,V3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_recal,source_ref,V3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_recal,source_ref,RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_recal,source_ref,RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_recal,source_ref,RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_recal,bn,V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_recal,bn,V3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_recal,bn,V3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_recal,bn,RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_recal,bn,RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_recal,bn,RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_recal,lac,V3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_recal,lac,V3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_recal,unitta:gamma=0,V3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_recal,unitta:gamma=0,V3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_recal,membn,V3,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_recal,membn,V3,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_recal,membn,V3,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_recal,membn,RV,0,resnet50,R50:5cea7ab58893,run.py,no
+tab_recal,membn,RV,1,resnet50,R50:5cea7ab58893,run.py,no
+tab_recal,membn,RV,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_recal,source,V3,0,resnet50,"RECAL(R50 5cea7ab58893, BN recalibrated)",run.py,no
+tab_recal,source,V3,1,resnet50,"RECAL(R50 5cea7ab58893, BN recalibrated)",run.py,no
+tab_recal,source,V3,2,resnet50,"RECAL(R50 5cea7ab58893, BN recalibrated)",run.py,no
+tab_recal,source,RV,0,resnet50,"RECAL(R50 5cea7ab58893, BN recalibrated)",run.py,no
+tab_recal,source,RV,1,resnet50,"RECAL(R50 5cea7ab58893, BN recalibrated)",run.py,no
+tab_recal,source,RV,2,resnet50,"RECAL(R50 5cea7ab58893, BN recalibrated)",run.py,no
+tab_recal,source_ref,V3,0,resnet50,"RECAL(R50 5cea7ab58893, BN recalibrated)",run.py,no
+tab_recal,source_ref,V3,1,resnet50,"RECAL(R50 5cea7ab58893, BN recalibrated)",run.py,no
+tab_recal,source_ref,V3,2,resnet50,"RECAL(R50 5cea7ab58893, BN recalibrated)",run.py,no
+tab_recal,source_ref,RV,0,resnet50,"RECAL(R50 5cea7ab58893, BN recalibrated)",run.py,no
+tab_recal,source_ref,RV,1,resnet50,"RECAL(R50 5cea7ab58893, BN recalibrated)",run.py,no
+tab_recal,source_ref,RV,2,resnet50,"RECAL(R50 5cea7ab58893, BN recalibrated)",run.py,no
+tab_recal,bn,V3,0,resnet50,"RECAL(R50 5cea7ab58893, BN recalibrated)",run.py,no
+tab_recal,bn,V3,1,resnet50,"RECAL(R50 5cea7ab58893, BN recalibrated)",run.py,no
+tab_recal,bn,V3,2,resnet50,"RECAL(R50 5cea7ab58893, BN recalibrated)",run.py,no
+tab_recal,bn,RV,0,resnet50,"RECAL(R50 5cea7ab58893, BN recalibrated)",run.py,no
+tab_recal,bn,RV,1,resnet50,"RECAL(R50 5cea7ab58893, BN recalibrated)",run.py,no
+tab_recal,bn,RV,2,resnet50,"RECAL(R50 5cea7ab58893, BN recalibrated)",run.py,no
+tab_recal,lac,V3,0,resnet50,"RECAL(R50 5cea7ab58893, BN recalibrated)",run.py,no
+tab_recal,lac,V3,1,resnet50,"RECAL(R50 5cea7ab58893, BN recalibrated)",run.py,no
+tab_recal,lac,V3,2,resnet50,"RECAL(R50 5cea7ab58893, BN recalibrated)",run.py,no
+tab_recal,lac,RV,0,resnet50,"RECAL(R50 5cea7ab58893, BN recalibrated)",run.py,no
+tab_recal,lac,RV,1,resnet50,"RECAL(R50 5cea7ab58893, BN recalibrated)",run.py,no
+tab_recal,lac,RV,2,resnet50,"RECAL(R50 5cea7ab58893, BN recalibrated)",run.py,no
+tab_recal,unitta:gamma=0,V3,0,resnet50,"RECAL(R50 5cea7ab58893, BN recalibrated)",run.py,no
+tab_recal,unitta:gamma=0,V3,1,resnet50,"RECAL(R50 5cea7ab58893, BN recalibrated)",run.py,no
+tab_recal,unitta:gamma=0,V3,2,resnet50,"RECAL(R50 5cea7ab58893, BN recalibrated)",run.py,no
+tab_recal,unitta:gamma=0,RV,0,resnet50,"RECAL(R50 5cea7ab58893, BN recalibrated)",run.py,no
+tab_recal,unitta:gamma=0,RV,1,resnet50,"RECAL(R50 5cea7ab58893, BN recalibrated)",run.py,no
+tab_recal,unitta:gamma=0,RV,2,resnet50,"RECAL(R50 5cea7ab58893, BN recalibrated)",run.py,no
+tab_recal,membn,V3,0,resnet50,"RECAL(R50 5cea7ab58893, BN recalibrated)",run.py,no
+tab_recal,membn,V3,1,resnet50,"RECAL(R50 5cea7ab58893, BN recalibrated)",run.py,no
+tab_recal,membn,V3,2,resnet50,"RECAL(R50 5cea7ab58893, BN recalibrated)",run.py,no
+tab_recal,membn,RV,0,resnet50,"RECAL(R50 5cea7ab58893, BN recalibrated)",run.py,no
+tab_recal,membn,RV,1,resnet50,"RECAL(R50 5cea7ab58893, BN recalibrated)",run.py,no
+tab_recal,membn,RV,2,resnet50,"RECAL(R50 5cea7ab58893, BN recalibrated)",run.py,no
+app_memory,lac_mem:w=1,S1,0,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:w=1,S1,1,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:w=1,S1,2,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:w=1,S3,0,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:w=1,S3,1,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:w=1,S3,2,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:w=1,S4,0,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:w=1,S4,1,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:w=1,S4,2,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:w=1,D1,0,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:w=1,D1,1,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:w=1,D1,2,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:w=1,D2,0,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:w=1,D2,1,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:w=1,D2,2,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:w=1,D3,0,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:w=1,D3,1,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:w=1,D3,2,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:w=1,D4-i,0,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:w=1,D4-i,1,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:w=1,D4-i,2,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:w=1,D4-s64,0,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:w=1,D4-s64,1,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:w=1,D4-s64,2,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:w=1,D4-s16,0,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:w=1,D4-s16,1,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:w=1,D4-s16,2,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:w=1,X1,0,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:w=1,X1,1,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:w=1,X1,2,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:w=1,X3,0,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:w=1,X3,1,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:w=1,X3,2,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:w=1,X4,0,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:w=1,X4,1,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:w=1,X4,2,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:oracle=1,S3,0,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:oracle=1,S3,1,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:oracle=1,S3,2,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:oracle=1,S4,0,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:oracle=1,S4,1,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:oracle=1,S4,2,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:oracle=1,D4-s64,0,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:oracle=1,D4-s64,1,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:oracle=1,D4-s64,2,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:oracle=1,D4-s16,0,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:oracle=1,D4-s16,1,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:oracle=1,D4-s16,2,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:oracle=1,X1,0,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:oracle=1,X1,1,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:oracle=1,X1,2,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:oracle=1,X3,0,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:oracle=1,X3,1,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:oracle=1,X3,2,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:oracle=1,X4,0,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:oracle=1,X4,1,resnet50,R50:5cea7ab58893,run.py,no
+app_memory,lac_mem:oracle=1,X4,2,resnet50,R50:5cea7ab58893,run.py,no
+tab_cifar,lac,C1,0,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,lac,C1,1,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,lac,C1,2,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,lac,C2,0,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,lac,C2,1,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,lac,C2,2,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,lac,C3,0,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,lac,C3,1,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,lac,C3,2,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,lac,C4,0,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,lac,C4,1,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,lac,C4,2,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,bn,C1,0,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,bn,C1,1,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,bn,C1,2,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,bn,C2,0,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,bn,C2,1,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,bn,C2,2,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,bn,C3,0,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,bn,C3,1,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,bn,C3,2,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,bn,C4,0,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,bn,C4,1,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,bn,C4,2,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,unitta,C1,0,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,unitta,C1,1,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,unitta,C1,2,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,unitta,C2,0,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,unitta,C2,1,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,unitta,C2,2,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,unitta,C3,0,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,unitta,C3,1,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,unitta,C3,2,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,unitta,C4,0,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,unitta,C4,1,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,unitta,C4,2,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,lame,C1,0,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,lame,C1,1,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,lame,C1,2,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,lame,C2,0,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,lame,C2,1,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,lame,C2,2,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,lame,C3,0,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,lame,C3,1,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,lame,C3,2,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,lame,C4,0,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,lame,C4,1,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,lame,C4,2,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,tribe,C1,0,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,tribe,C1,1,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,tribe,C1,2,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,tribe,C2,0,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,tribe,C2,1,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,tribe,C2,2,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,tribe,C3,0,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,tribe,C3,1,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,tribe,C3,2,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,tribe,C4,0,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,tribe,C4,1,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,tribe,C4,2,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,source,C1,0,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,source,C1,1,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,source,C1,2,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,source,C2,0,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,source,C2,1,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,source,C2,2,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,source,C3,0,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,source,C3,1,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,source,C3,2,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,source,C4,0,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,source,C4,1,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+tab_cifar,source,C4,2,resnext29,RobustBench Hendrycks2020AugMix_ResNeXt (CIFAR-100),cifar/run_cifar.py,no
+OPT-val-seeds12,tribe,V1L,1,resnet50,R50:5cea7ab58893,run.py,yes
+OPT-val-seeds12,tribe,V1L,2,resnet50,R50:5cea7ab58893,run.py,yes
+OPT-val-seeds12,tribe,V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,tribe,V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,tribe,V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,tribe,V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,tribe,V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,tribe,V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,tribe:lr=0.0005,V1L,1,resnet50,R50:5cea7ab58893,run.py,yes
+OPT-val-seeds12,tribe:lr=0.0005,V1L,2,resnet50,R50:5cea7ab58893,run.py,yes
+OPT-val-seeds12,tribe:lr=0.0005,V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,tribe:lr=0.0005,V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,tribe:lr=0.0005,V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,tribe:lr=0.0005,V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,tribe:lr=0.0005,V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,tribe:lr=0.0005,V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,tribe:lr=0.0001,V1L,1,resnet50,R50:5cea7ab58893,run.py,yes
+OPT-val-seeds12,tribe:lr=0.0001,V1L,2,resnet50,R50:5cea7ab58893,run.py,yes
+OPT-val-seeds12,tribe:lr=0.0001,V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,tribe:lr=0.0001,V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,tribe:lr=0.0001,V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,tribe:lr=0.0001,V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,tribe:lr=0.0001,V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,tribe:lr=0.0001,V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,caster,V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,caster,V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,caster,V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,caster,V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,caster,V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,caster,V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,caster,V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,caster,V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,caster:tau=0.5,V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,caster:tau=0.5,V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,caster:tau=0.5,V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,caster:tau=0.5,V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,caster:tau=0.5,V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,caster:tau=0.5,V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,caster:tau=0.5,V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,caster:tau=0.5,V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,caster:tau=1.5,V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,caster:tau=1.5,V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,caster:tau=1.5,V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,caster:tau=1.5,V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,caster:tau=1.5,V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,caster:tau=1.5,V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,caster:tau=1.5,V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,caster:tau=1.5,V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,unitta,V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,unitta,V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,unitta,V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,unitta,V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,unitta,V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,unitta,V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,unitta,V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,unitta,V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,unitta:gamma=0.05,V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,unitta:gamma=0.05,V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,unitta:gamma=0.05,V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,unitta:gamma=0.05,V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,unitta:gamma=0.05,V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,unitta:gamma=0.05,V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,unitta:gamma=0.05,V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,unitta:gamma=0.05,V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,unitta:gamma=0,V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,unitta:gamma=0,V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,unitta:gamma=0,V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,unitta:gamma=0,V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,unitta:gamma=0,V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,unitta:gamma=0,V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lame,V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lame,V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lame,V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lame,V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lame,V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lame,V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lame,V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lame,V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lame:knn=3,V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lame:knn=3,V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lame:knn=3,V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lame:knn=3,V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lame:knn=3,V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lame:knn=3,V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lame:knn=3,V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lame:knn=3,V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"lame:affinity=knn,knn=5",V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"lame:affinity=knn,knn=5",V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"lame:affinity=knn,knn=5",V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"lame:affinity=knn,knn=5",V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"lame:affinity=knn,knn=5",V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"lame:affinity=knn,knn=5",V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"lame:affinity=knn,knn=5",V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"lame:affinity=knn,knn=5",V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"lame:affinity=knn,knn=3",V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"lame:affinity=knn,knn=3",V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"lame:affinity=knn,knn=3",V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"lame:affinity=knn,knn=3",V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"lame:affinity=knn,knn=3",V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"lame:affinity=knn,knn=3",V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"lame:affinity=knn,knn=3",V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"lame:affinity=knn,knn=3",V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"lame:affinity=knn,knn=1",V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"lame:affinity=knn,knn=1",V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"lame:affinity=knn,knn=1",V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"lame:affinity=knn,knn=1",V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"lame:affinity=knn,knn=1",V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"lame:affinity=knn,knn=1",V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"lame:affinity=knn,knn=1",V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"lame:affinity=knn,knn=1",V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,tent,V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,tent,V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,tent,V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,tent,V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,tent,V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,tent,V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,tent,V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,tent,V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"tent:opt=sgd,lr=0.00025",V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"tent:opt=sgd,lr=0.00025",V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"tent:opt=sgd,lr=0.00025",V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"tent:opt=sgd,lr=0.00025",V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"tent:opt=sgd,lr=0.00025",V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"tent:opt=sgd,lr=0.00025",V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"tent:opt=sgd,lr=0.00025",V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"tent:opt=sgd,lr=0.00025",V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"tent:opt=sgd,lr=0.001",V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"tent:opt=sgd,lr=0.001",V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"tent:opt=sgd,lr=0.001",V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"tent:opt=sgd,lr=0.001",V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"tent:opt=sgd,lr=0.001",V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"tent:opt=sgd,lr=0.001",V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"tent:opt=sgd,lr=0.001",V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"tent:opt=sgd,lr=0.001",V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"tent:opt=adam,lr=0.0001",V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"tent:opt=adam,lr=0.0001",V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"tent:opt=adam,lr=0.0001",V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"tent:opt=adam,lr=0.0001",V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"tent:opt=adam,lr=0.0001",V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"tent:opt=adam,lr=0.0001",V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"tent:opt=adam,lr=0.0001",V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"tent:opt=adam,lr=0.0001",V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"tent:opt=adam,lr=0.001",V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"tent:opt=adam,lr=0.001",V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"tent:opt=adam,lr=0.001",V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"tent:opt=adam,lr=0.001",V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"tent:opt=adam,lr=0.001",V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"tent:opt=adam,lr=0.001",V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"tent:opt=adam,lr=0.001",V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"tent:opt=adam,lr=0.001",V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,eata,V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,eata,V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,eata,V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,eata,V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,eata,V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,eata,V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,eata,V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,eata,V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"eata:opt=sgd,lr=0.00025",V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"eata:opt=sgd,lr=0.00025",V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"eata:opt=sgd,lr=0.00025",V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"eata:opt=sgd,lr=0.00025",V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"eata:opt=sgd,lr=0.00025",V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"eata:opt=sgd,lr=0.00025",V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"eata:opt=sgd,lr=0.00025",V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"eata:opt=sgd,lr=0.00025",V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"eata:opt=sgd,lr=0.001",V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"eata:opt=sgd,lr=0.001",V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"eata:opt=sgd,lr=0.001",V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"eata:opt=sgd,lr=0.001",V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"eata:opt=sgd,lr=0.001",V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"eata:opt=sgd,lr=0.001",V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"eata:opt=sgd,lr=0.001",V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"eata:opt=sgd,lr=0.001",V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"eata:opt=adam,lr=0.0001",V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"eata:opt=adam,lr=0.0001",V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"eata:opt=adam,lr=0.0001",V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"eata:opt=adam,lr=0.0001",V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"eata:opt=adam,lr=0.0001",V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"eata:opt=adam,lr=0.0001",V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"eata:opt=adam,lr=0.0001",V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"eata:opt=adam,lr=0.0001",V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"eata:opt=adam,lr=0.001",V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"eata:opt=adam,lr=0.001",V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"eata:opt=adam,lr=0.001",V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"eata:opt=adam,lr=0.001",V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"eata:opt=adam,lr=0.001",V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"eata:opt=adam,lr=0.001",V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"eata:opt=adam,lr=0.001",V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"eata:opt=adam,lr=0.001",V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,sar,V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,sar,V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,sar,V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,sar,V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,sar,V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,sar,V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,sar,V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,sar,V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,sar:lr=0.00025,V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,sar:lr=0.00025,V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,sar:lr=0.00025,V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,sar:lr=0.00025,V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,sar:lr=0.00025,V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,sar:lr=0.00025,V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,sar:lr=0.00025,V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,sar:lr=0.00025,V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,sar:lr=0.001,V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,sar:lr=0.001,V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,sar:lr=0.001,V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,sar:lr=0.001,V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,sar:lr=0.001,V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,sar:lr=0.001,V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,sar:lr=0.001,V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,sar:lr=0.001,V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,roid,V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,roid,V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,roid,V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,roid,V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,roid,V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,roid,V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,roid,V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,roid,V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"roid:opt=sgd,lr=0.00025",V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"roid:opt=sgd,lr=0.00025",V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"roid:opt=sgd,lr=0.00025",V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"roid:opt=sgd,lr=0.00025",V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"roid:opt=sgd,lr=0.00025",V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"roid:opt=sgd,lr=0.00025",V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"roid:opt=sgd,lr=0.00025",V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"roid:opt=sgd,lr=0.00025",V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"roid:opt=sgd,lr=0.001",V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"roid:opt=sgd,lr=0.001",V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"roid:opt=sgd,lr=0.001",V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"roid:opt=sgd,lr=0.001",V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"roid:opt=sgd,lr=0.001",V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"roid:opt=sgd,lr=0.001",V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"roid:opt=sgd,lr=0.001",V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"roid:opt=sgd,lr=0.001",V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"roid:opt=adam,lr=0.0001",V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"roid:opt=adam,lr=0.0001",V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"roid:opt=adam,lr=0.0001",V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"roid:opt=adam,lr=0.0001",V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"roid:opt=adam,lr=0.0001",V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"roid:opt=adam,lr=0.0001",V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"roid:opt=adam,lr=0.0001",V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"roid:opt=adam,lr=0.0001",V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"roid:opt=adam,lr=0.001",V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"roid:opt=adam,lr=0.001",V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"roid:opt=adam,lr=0.001",V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"roid:opt=adam,lr=0.001",V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"roid:opt=adam,lr=0.001",V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"roid:opt=adam,lr=0.001",V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"roid:opt=adam,lr=0.001",V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"roid:opt=adam,lr=0.001",V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,reservoirtta,V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,reservoirtta,V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,reservoirtta,V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,reservoirtta,V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,reservoirtta,V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,reservoirtta,V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,reservoirtta,V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,reservoirtta,V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"reservoirtta:opt=sgd,lr=0.00025",V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"reservoirtta:opt=sgd,lr=0.00025",V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"reservoirtta:opt=sgd,lr=0.00025",V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"reservoirtta:opt=sgd,lr=0.00025",V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"reservoirtta:opt=sgd,lr=0.00025",V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"reservoirtta:opt=sgd,lr=0.00025",V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"reservoirtta:opt=sgd,lr=0.00025",V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"reservoirtta:opt=sgd,lr=0.00025",V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"reservoirtta:opt=sgd,lr=0.001",V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"reservoirtta:opt=sgd,lr=0.001",V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"reservoirtta:opt=sgd,lr=0.001",V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"reservoirtta:opt=sgd,lr=0.001",V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"reservoirtta:opt=sgd,lr=0.001",V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"reservoirtta:opt=sgd,lr=0.001",V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"reservoirtta:opt=sgd,lr=0.001",V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"reservoirtta:opt=sgd,lr=0.001",V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"reservoirtta:opt=adam,lr=0.0001",V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"reservoirtta:opt=adam,lr=0.0001",V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"reservoirtta:opt=adam,lr=0.0001",V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"reservoirtta:opt=adam,lr=0.0001",V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"reservoirtta:opt=adam,lr=0.0001",V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"reservoirtta:opt=adam,lr=0.0001",V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"reservoirtta:opt=adam,lr=0.0001",V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"reservoirtta:opt=adam,lr=0.0001",V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"reservoirtta:opt=adam,lr=0.001",V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"reservoirtta:opt=adam,lr=0.001",V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"reservoirtta:opt=adam,lr=0.001",V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"reservoirtta:opt=adam,lr=0.001",V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"reservoirtta:opt=adam,lr=0.001",V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"reservoirtta:opt=adam,lr=0.001",V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"reservoirtta:opt=adam,lr=0.001",V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"reservoirtta:opt=adam,lr=0.001",V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,rotta,V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,rotta,V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,rotta,V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,rotta,V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,rotta,V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,rotta,V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,rotta,V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,rotta,V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"rotta:opt=adam,lr=0.0001",V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"rotta:opt=adam,lr=0.0001",V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"rotta:opt=adam,lr=0.0001",V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"rotta:opt=adam,lr=0.0001",V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"rotta:opt=adam,lr=0.0001",V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"rotta:opt=adam,lr=0.0001",V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"rotta:opt=adam,lr=0.0001",V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"rotta:opt=adam,lr=0.0001",V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"rotta:opt=sgd,lr=0.0001",V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"rotta:opt=sgd,lr=0.0001",V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"rotta:opt=sgd,lr=0.0001",V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"rotta:opt=sgd,lr=0.0001",V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"rotta:opt=sgd,lr=0.0001",V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"rotta:opt=sgd,lr=0.0001",V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"rotta:opt=sgd,lr=0.0001",V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"rotta:opt=sgd,lr=0.0001",V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"rotta:opt=sgd,lr=0.00025",V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"rotta:opt=sgd,lr=0.00025",V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"rotta:opt=sgd,lr=0.00025",V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"rotta:opt=sgd,lr=0.00025",V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"rotta:opt=sgd,lr=0.00025",V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"rotta:opt=sgd,lr=0.00025",V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"rotta:opt=sgd,lr=0.00025",V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"rotta:opt=sgd,lr=0.00025",V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"rotta:opt=sgd,lr=0.001",V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"rotta:opt=sgd,lr=0.001",V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"rotta:opt=sgd,lr=0.001",V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"rotta:opt=sgd,lr=0.001",V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"rotta:opt=sgd,lr=0.001",V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"rotta:opt=sgd,lr=0.001",V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"rotta:opt=sgd,lr=0.001",V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"rotta:opt=sgd,lr=0.001",V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac,V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac,V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac,V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac,V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac,V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac,V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:state_p=em,V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:state_p=em,V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:state_p=em,V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:state_p=em,V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:state_p=em,V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:state_p=em,V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:state_p=em,V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:state_p=em,V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:state_p=uniform,V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:state_p=uniform,V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:state_p=uniform,V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:state_p=uniform,V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:state_p=uniform,V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:state_p=uniform,V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:state_p=uniform,V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:state_p=uniform,V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:amax=1.5,V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:amax=1.5,V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:amax=1.5,V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:amax=1.5,V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:amax=1.5,V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:amax=1.5,V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:amax=1.5,V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:amax=1.5,V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:amax=3,V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:amax=3,V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:amax=3,V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:amax=3,V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:amax=3,V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:amax=3,V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:amax=3,V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:amax=3,V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:amax=4,V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:amax=4,V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:amax=4,V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:amax=4,V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:amax=4,V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:amax=4,V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:amax=4,V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:amax=4,V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"lac:state_p=em,amax=4",V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"lac:state_p=em,amax=4",V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"lac:state_p=em,amax=4",V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"lac:state_p=em,amax=4",V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"lac:state_p=em,amax=4",V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"lac:state_p=em,amax=4",V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"lac:state_p=em,amax=4",V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,"lac:state_p=em,amax=4",V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:out_p=state,V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:out_p=state,V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:out_p=state,V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:out_p=state,V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:out_p=state,V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:out_p=state,V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:out_p=state,V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:out_p=state,V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:out_p=mean,V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:out_p=mean,V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:out_p=mean,V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:out_p=mean,V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:out_p=mean,V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:out_p=mean,V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:out_p=mean,V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:out_p=mean,V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:out_p=uniform,V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:out_p=uniform,V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:out_p=uniform,V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:out_p=uniform,V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:out_p=uniform,V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:out_p=uniform,V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:out_p=uniform,V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:out_p=uniform,V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:alpha=16,V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:alpha=16,V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:alpha=16,V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:alpha=16,V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:alpha=16,V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:alpha=16,V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:alpha=16,V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:alpha=16,V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:amax_out=2,V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:amax_out=2,V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:amax_out=2,V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:amax_out=2,V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:amax_out=2,V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:amax_out=2,V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:amax_out=2,V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:amax_out=2,V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:w=0.75,V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:w=0.75,V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:w=0.75,V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:w=0.75,V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:w=0.75,V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:w=0.75,V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:w=0.75,V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:w=0.75,V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:w=0.5,V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:w=0.5,V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:w=0.5,V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:w=0.5,V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:w=0.5,V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:w=0.5,V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:w=0.5,V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:w=0.5,V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:prior=0,V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:prior=0,V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:prior=0,V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:prior=0,V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:prior=0,V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:prior=0,V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:prior=0,V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac:prior=0,V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac_mem,V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac_mem,V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac_mem,V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac_mem,V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac_mem,V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac_mem,V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac_mem,V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac_mem,V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac_mem:w=1,V1L,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac_mem:w=1,V1L,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac_mem:w=1,V3,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac_mem:w=1,V3,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac_mem:w=1,V4,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac_mem:w=1,V4,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac_mem:w=1,V5,1,resnet50,R50:5cea7ab58893,run.py,no
+OPT-val-seeds12,lac_mem:w=1,V5,2,resnet50,R50:5cea7ab58893,run.py,no
+OPT-note-iabn-all12,note,S1,0,resnet50,IABN-R50:7fcc567273b0,run.py,no
+OPT-note-iabn-all12,note,S1,1,resnet50,IABN-R50:7fcc567273b0,run.py,no
+OPT-note-iabn-all12,note,S1,2,resnet50,IABN-R50:7fcc567273b0,run.py,no
+OPT-note-iabn-all12,note,S3,0,resnet50,IABN-R50:7fcc567273b0,run.py,no
+OPT-note-iabn-all12,note,S3,1,resnet50,IABN-R50:7fcc567273b0,run.py,no
+OPT-note-iabn-all12,note,S3,2,resnet50,IABN-R50:7fcc567273b0,run.py,no
+OPT-note-iabn-all12,note,D1,0,resnet50,IABN-R50:7fcc567273b0,run.py,no
+OPT-note-iabn-all12,note,D1,1,resnet50,IABN-R50:7fcc567273b0,run.py,no
+OPT-note-iabn-all12,note,D1,2,resnet50,IABN-R50:7fcc567273b0,run.py,no
+OPT-note-iabn-all12,note,D3,0,resnet50,IABN-R50:7fcc567273b0,run.py,no
+OPT-note-iabn-all12,note,D3,1,resnet50,IABN-R50:7fcc567273b0,run.py,no
+OPT-note-iabn-all12,note,D3,2,resnet50,IABN-R50:7fcc567273b0,run.py,no
+OPT-note-iabn-all12,note,D4-i,0,resnet50,IABN-R50:7fcc567273b0,run.py,no
+OPT-note-iabn-all12,note,D4-i,1,resnet50,IABN-R50:7fcc567273b0,run.py,no
+OPT-note-iabn-all12,note,D4-i,2,resnet50,IABN-R50:7fcc567273b0,run.py,no
+OPT-note-iabn-all12,note,D4-s64,0,resnet50,IABN-R50:7fcc567273b0,run.py,no
+OPT-note-iabn-all12,note,D4-s64,1,resnet50,IABN-R50:7fcc567273b0,run.py,no
+OPT-note-iabn-all12,note,D4-s64,2,resnet50,IABN-R50:7fcc567273b0,run.py,no
+OPT-note-iabn-all12,note,D4-s16,0,resnet50,IABN-R50:7fcc567273b0,run.py,no
+OPT-note-iabn-all12,note,D4-s16,1,resnet50,IABN-R50:7fcc567273b0,run.py,no
+OPT-note-iabn-all12,note,D4-s16,2,resnet50,IABN-R50:7fcc567273b0,run.py,no
+OPT-note-iabn-all12,note,X1,0,resnet50,IABN-R50:7fcc567273b0,run.py,no
+OPT-note-iabn-all12,note,X1,1,resnet50,IABN-R50:7fcc567273b0,run.py,no
+OPT-note-iabn-all12,note,X1,2,resnet50,IABN-R50:7fcc567273b0,run.py,no

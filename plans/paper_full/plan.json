@@ -1,0 +1,239 @@
+{
+ "order": [
+  "prep",
+  "validation",
+  "final-fixed",
+  "cifar",
+  "analysis",
+  "cpu",
+  "selection",
+  "final-selected",
+  "audit",
+  "bench",
+  "finish",
+  "a100"
+ ],
+ "phases": {
+  "validation": {
+   "jobs": 376,
+   "a100_h": 8.12
+  },
+  "a100": {
+   "jobs": 30,
+   "a100_h": 6.69
+  },
+  "final-fixed": {
+   "jobs": 1000,
+   "a100_h": 40.08
+  },
+  "final-selected": {
+   "jobs": 503,
+   "a100_h": 19.89
+  },
+  "prep": {
+   "jobs": 0,
+   "a100_h": 1.35,
+   "tasks": [
+    "host checks: free GPU memory (4090 >= 23 GB; A100 40 / 80 GB), RAM >= 48 GB, disk >= 150 GB",
+    "unit, pipeline, data, runner tests",
+    "equivalence tests (official code, research code) -> equivalence.json",
+    "pin checkpoints R50 / R18",
+    "pools, class statistics, CASTER statistics (R50, R18)",
+    "IABN source for NOTE",
+    "BN-recalibrated checkpoint (built once, pinned)",
+    "reference checks R50, R18, IABN, RECAL (clean accuracy, BN agreement)",
+    "GPU smoke tests (all families, fp32 retry) + CIFAR smoke"
+   ]
+  },
+  "selection": {
+   "jobs": 0,
+   "a100_h": 0.0,
+   "tasks": [
+    "validation selection"
+   ]
+  },
+  "cifar": {
+   "jobs": 72,
+   "a100_h": 4.0,
+   "tasks": [
+    "CIFAR-100-C, 6 methods x C1-C4 x 3 seeds (72 runs)"
+   ]
+  },
+  "analysis": {
+   "jobs": 6,
+   "a100_h": 1.2,
+   "tasks": [
+    "analysis.py R50 + R18 x seeds 0-2 (6 runs)"
+   ]
+  },
+  "cpu": {
+   "jobs": 0,
+   "a100_h": 0.0,
+   "tasks": [
+    "sweep label statistics",
+    "fig_corruptions.png"
+   ]
+  },
+  "audit": {
+   "jobs": 0,
+   "a100_h": 0.1,
+   "tasks": [
+    "gradient / Balanced-BN / CASTER audits with the selected specs"
+   ]
+  },
+  "bench": {
+   "jobs": 0,
+   "a100_h": 0.4,
+   "tasks": [
+    "cost benchmark (alone on the GPU)"
+   ]
+  },
+  "finish": {
+   "jobs": 0,
+   "a100_h": 0.0,
+   "tasks": [
+    "summaries, STATUS, tables, zip, DONE"
+   ]
+  }
+ },
+ "totals": {
+  "gpu_h_4090_a100_equiv": 75.1,
+  "gpu_h_4090": 93.9,
+  "wall_h_4090": 72.2,
+  "gpu_h_a100": 6.7,
+  "speed_4090_vs_a100": 1.25,
+  "concurrency_gain": 1.3
+ },
+ "reconciliation": {
+  "inventory_required": 1998,
+  "plan": 1909,
+  "only_in_inventory": {
+   "lac_mem (variant dropped)": 107,
+   "RoTTA optimizer profile (RoTTA official only)": 28
+  },
+  "only_in_plan": {
+   "selected UniTTA on ResNet-18 for tab_r18 (the paper's UniTTA-dagger row)": 24,
+   "EATA d_margin 0.4 candidate (official 0.05 is the default)": 7,
+   "SAR without model recovery candidate (official reset constant 0.2 is the default)": 7,
+   "V-fix seeds 1-2 for tab_2x2 (three seeds in every cell)": 8
+  },
+  "unexplained": []
+ },
+ "unbuildable_specs": {},
+ "selection": {
+  "lac": "lac",
+  "tribe": "tribe",
+  "caster": "caster",
+  "unitta": "unitta:gamma=0",
+  "lame": "lame:affinity=knn,knn=3",
+  "tent": "tent",
+  "eata": "eata",
+  "sar": "sar",
+  "roid": "roid",
+  "reservoirtta": "reservoirtta",
+  "rotta": "rotta"
+ },
+ "selection_assumed": true,
+ "grid_sha1": "29bf69dbf93b",
+ "tune": {
+  "lac": [
+   "lac",
+   "lac:state_p=em",
+   "lac:state_p=uniform",
+   "lac:state_p=em,amax=4",
+   "lac:amax=1.5",
+   "lac:amax=3",
+   "lac:amax=4",
+   "lac:out_p=state",
+   "lac:out_p=mean",
+   "lac:out_p=uniform",
+   "lac:alpha=16",
+   "lac:amax_out=2",
+   "lac:w=0.75",
+   "lac:w=0.5",
+   "lac:prior=0"
+  ],
+  "tribe": [
+   "tribe",
+   "tribe:lr=0.0005",
+   "tribe:lr=0.0001"
+  ],
+  "caster": [
+   "caster",
+   "caster:tau=0.5",
+   "caster:tau=1.5"
+  ],
+  "unitta": [
+   "unitta",
+   "unitta:gamma=0.05",
+   "unitta:gamma=0"
+  ],
+  "lame": [
+   "lame",
+   "lame:knn=3",
+   "lame:affinity=knn,knn=5",
+   "lame:affinity=knn,knn=3",
+   "lame:affinity=knn,knn=1"
+  ],
+  "tent": [
+   "tent",
+   "tent:opt=sgd,lr=0.00025",
+   "tent:opt=sgd,lr=0.001",
+   "tent:opt=adam,lr=0.0001",
+   "tent:opt=adam,lr=0.001"
+  ],
+  "eata": [
+   "eata",
+   "eata:opt=sgd,lr=0.00025",
+   "eata:opt=sgd,lr=0.001",
+   "eata:opt=adam,lr=0.0001",
+   "eata:opt=adam,lr=0.001",
+   "eata:d_margin=0.4"
+  ],
+  "sar": [
+   "sar",
+   "sar:lr=0.00025",
+   "sar:lr=0.001",
+   "sar:reset_constant=0"
+  ],
+  "roid": [
+   "roid",
+   "roid:opt=sgd,lr=0.00025",
+   "roid:opt=sgd,lr=0.001",
+   "roid:opt=adam,lr=0.0001",
+   "roid:opt=adam,lr=0.001"
+  ],
+  "reservoirtta": [
+   "reservoirtta",
+   "reservoirtta:opt=sgd,lr=0.00025",
+   "reservoirtta:opt=sgd,lr=0.001",
+   "reservoirtta:opt=adam,lr=0.0001",
+   "reservoirtta:opt=adam,lr=0.001"
+  ],
+  "rotta": [
+   "rotta"
+  ]
+ },
+ "dropped": [
+  [
+   "lac",
+   "output-code mixing weight 0.3 vs 1 (research grid tr30/tr100)",
+   "the output pass uses eta = 1 (fixed in lac/method.py)"
+  ],
+  [
+   "lac",
+   "separate kappa for the EM of the state pass (research grid 16, 64)",
+   "one alpha serves both passes in lac/method.py"
+  ],
+  [
+   "lac_mem",
+   "domain-memory variant (w = 0.75, w = 1)",
+   "variant dropped from the paper"
+  ],
+  [
+   "rotta",
+   "optimizer profiles (Adam 1e-4, SGD 1e-4 / 2.5e-4 / 1e-3)",
+   "RoTTA is run in its official configuration"
+  ]
+ ]
+}

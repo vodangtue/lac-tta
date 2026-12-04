@@ -1,0 +1,30 @@
+A corruptions: mismatches []
+B stream S1: 1600 batches, identical=True
+B stream S3: 1600 batches, identical=True
+B stream S4: 6300 batches, identical=True
+B stream D1: 480 batches, identical=True
+B stream D2: 480 batches, identical=True
+B stream D3: 550 batches, identical=True
+B stream D4-i: 960 batches, identical=True
+B stream D4-s64: 960 batches, identical=True
+B stream D4-s16: 3780 batches, identical=True
+B stream X1: 240 batches, identical=True
+B stream X3: 240 batches, identical=True
+B stream X4: 912 batches, identical=True
+B stream V1L: 1120 batches, identical=True
+B stream V3: 336 batches, identical=True
+B stream V4: 1323 batches, identical=True
+B stream V5: 480 batches, identical=True
+B stream RV: 912 batches, identical=True
+C lac4-none-tr100-a4-w1-x2: max |log p diff| over 25 batches = 4.77e-07
+C lac4-none-tr100-a4-w0.75-x2: max |log p diff| over 25 batches = 4.77e-07
+C lac4-none-mean-a0-w1-x2: max |log p diff| over 25 batches = 5.96e-07
+C lac4-none-mean-a0-w0-x2: max |log p diff| over 25 batches = 4.77e-07
+C lac4-none-tr100-a4-w1-x2-np: max |log p diff| over 25 batches = 4.77e-07
+C lac4-none-tr100-a4-w1-x4: max |log p diff| over 25 batches = 4.77e-07
+C lac4-none-tr100-a4-w1-x1.5: max |log p diff| over 25 batches = 4.77e-07
+C lac4-none-em-a4-w1-x4: max |log p diff| over 25 batches = 4.77e-07
+D class stats max diff: 0.0
+E MemBN / alpha-BN bs64: max |log p diff| = 0.00e+00, MemBN resets 1 vs 1
+E MemBN / alpha-BN bs16: max |log p diff| = 0.00e+00, MemBN resets 1 vs 1
+exit 0

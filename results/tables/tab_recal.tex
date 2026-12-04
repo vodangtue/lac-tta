@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering\footnotesize
+\caption{BN-recalibration diagnostic on validation streams: the paper checkpoint as trained, and with its BN running statistics re-estimated once on the clean training images (weights unchanged; one pinned checkpoint). Error (\%), mean$\pm$sd over seeds 0, 1, 2.}
+\label{tab:recal}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{llcc}
+\toprule
+Checkpoint & Method & V-sort64 & V-real\\
+\midrule
+as trained & Source & 40.0$\pm$0.2 & 12.6$\pm$0.3\\
+as trained & Source, reference statistics & 92.1$\pm$0.5 & 83.1$\pm$0.2\\
+as trained & BN-Adapt & 59.7$\pm$0.2 & 85.0$\pm$0.4\\
+as trained & \textbf{\method{}} & 21.1$\pm$0.5 & 15.8$\pm$0.3\\
+as trained & \uni{} & 29.6$\pm$0.5 & 8.3$\pm$0.2\\
+as trained & MemBN & 32.8$\pm$0.2 & 12.4$\pm$0.4\\
+BN recalibrated & Source & 40.8$\pm$0.2 & 11.9$\pm$0.2\\
+BN recalibrated & Source, reference statistics & 46.1$\pm$0.4 & 14.7$\pm$0.1\\
+BN recalibrated & BN-Adapt & 59.7$\pm$0.3 & 85.0$\pm$0.4\\
+BN recalibrated & \textbf{\method{}} & 21.0$\pm$0.4 & 13.0$\pm$0.6\\
+BN recalibrated & \uni{} & 29.9$\pm$0.7 & 8.2$\pm$0.2\\
+BN recalibrated & MemBN & 32.3$\pm$0.1 & 12.5$\pm$0.4\\
+\bottomrule
+\end{tabular}
+\end{table}

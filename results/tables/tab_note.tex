@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering\footnotesize
+\caption{Targeted NOTE comparison: error (\%), mean$\pm$sd over seeds 0, 1, 2. NOTE: official implementation through the UniTTA code with default settings, run with two source models: a ResNet-50 fine-tuned with instance-aware BN (IABN) as in the original method (same recipe as our checkpoint), and our BN-trained checkpoint with its BN layers replaced by IABN at test time, as in the UniTTA benchmark.}
+\label{tab:note}
+\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{lccc}
+\toprule
+Method & Fix-sort64 & S-sort16 & X-sort64\\
+\midrule
+\textbf{\method{}} & \textbf{4.2}$\pm$0.1 & \textbf{17.8}$\pm$0.4 & \textbf{19.5}$\pm$0.4\\
+NOTE, source trained with IABN & 14.1$\pm$0.3 & 32.8$\pm$0.2 & 24.2$\pm$0.1\\
+NOTE, IABN at test time only & 35.5$\pm$0.3 & 53.5$\pm$0.2 & 55.6$\pm$0.3\\
+\uni{} & 15.7$\pm$0.1 & 34.6$\pm$0.4 & 20.2$\pm$0.4\\
+TRIBE$^\dagger$ & 7.9$\pm$0.1 & 38.5$\pm$0.4 & 23.8$\pm$0.2\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
