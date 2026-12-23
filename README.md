@@ -4,7 +4,7 @@ Code, benchmark, run logs and table scripts for
 
 > **Test-Time Adaptation on Class-Correlated Remote-Sensing Streams via Label-Aware Affine Codes**
 > Dang Tue Vo, Le Trong Hiep Van, Pham Gia Nguyen Truong, Quoc Cuong Tran
-> Submitted to *Neurocomputing*, 2026.
+> Submitted to *Image and Vision Computing*, 2026.
 
 ## The problem
 
@@ -213,7 +213,7 @@ The tests against the development code need that code (`RESEARCH_DIR`), which is
 @article{vo2026lac,
   title   = {Test-Time Adaptation on Class-Correlated Remote-Sensing Streams via Label-Aware Affine Codes},
   author  = {Vo, Dang Tue and Van, Le Trong Hiep and Truong, Pham Gia Nguyen and Tran, Quoc Cuong},
-  journal = {Neurocomputing (submitted)},
+  journal = {Image and Vision Computing (submitted)},
   year    = {2026}
 }
 ```
